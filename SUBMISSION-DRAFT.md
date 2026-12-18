@@ -1,4 +1,4 @@
-# Vault Reveal 提交材料草稿（部署+纵切 8/8 已过 2026-12-19，待 profile/GitHub/视频后提交）
+# Vault Reveal 提交材料草稿（部署+纵切 8/8 已过 2026-12-19，待 profile/视频后提交，GitHub 已推）
 
 奖池 $1,000.00 USD，截止 2026-12-22 18:00 CST，内部死线 12-21 18:00 CST。
 Program ID: `7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi`（devnet 已部署 deployed=true，Explorer: https://explorer.solana.com/address/7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi?cluster=devnet ）
@@ -54,6 +54,6 @@ evidence/slice-evidence-room1797621784-item8.json。
 - 姓名/邮箱/居住国/角色：以 profile 实页为准（卡用户 Telegram 确认）
 - 收款钱包：Solana 默认收款地址（只收不签，提交时从记忆文件取，不在此复述）
 - 分类 ≤3：Game / VRF / Ephemeral Rollup（以表单选项为准）
-- GitHub：https://github.com/ZhangHaozhi001/vault-reveal （公开仓，main=f337953，2026-12-19 推仓回读核实）；网站/Pitch&Demo：前端+60秒视频后填
+- GitHub：https://github.com/ZhangHaozhi001/vault-reveal （公开仓，main=31dea93，2026-12-19 推仓回读核实（第225轮 ls-remote 复核））；网站/Pitch&Demo：前端+60秒视频后填
 - 链上地址：Program ID 如上；Explorer 链接已补（item1-8 证据齐）
 - X 账号：@0xMogul；队友 Telegram：按组队口径填

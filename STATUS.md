@@ -1,5 +1,6 @@
-# Vault Reveal 保底状态（2026-12-19 04:0x CST 更新）
+# Vault Reveal 保底状态（2026-12-19 04:29 CST 更新）
 
+- 最新（第225轮，2026-12-19 04:29 CST）：部署+纵切8/8后复核轮，未重跑 deploy/slice、未花币；直连 devnet getHealth 1.8s ok、program 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi executable=true 源头回读（slot 534541309）；git ls-remote main=31dea93=本地 HEAD（草稿旧哈希 f337953 实为 master，已修正）；双中继未监听（已无需）；剩 profile（卡 Telegram 确认）/demo 视频（app/index.html+分镜在位、无视频文件），建议停守护、转主会话收尾提交。
 - 最新（第224轮，2026-12-19 04:0x CST）：GitHub 推仓完成——公开仓 ZhangHaozhi001/vault-reveal 新建、main 已推并回读核实（remote main=f337953=本地 HEAD，密钥扫描净、无 keypair 入仓）；SUBMISSION-DRAFT 已填 GitHub 链接。保底 deployed=true、纵切 8/8（room1797621784）；剩 profile（卡 Telegram 确认）/demo 视频，建议停守护、转主会话收尾提交。
 - 最新（第223轮，2026-12-19 03:44 CST）：与222轮重叠轮独立复核纵切8/8（room1797621784 verdict全pass、HEAD bb60730、无remote），未重跑未花币；出口转快窗（中继8899 2.6s/直连devnet 2.8s getHealth ok），gh登录有效但 vault-reveal 仓不存在、须新建仓推（留主会话趁快窗）；剩 profile/GitHub推仓/demo视频，建议停守护。
 - 最新（第222轮，2026-12-19 03:43 CST）：纵切 8/8 全过！双中继重拉（8899 pid 15625/8901 pid 15626），第一跑 room1797620459 item1-6 pass、item7 commit超60s窗口拒（Custom 6007）；第二跑 room1797621784 EXIT 0 item1-8 全 pass（target=327、item7房1797621785 phase=5退款1000、item8前端就绪），证据 evidence/slice-evidence-room1797621784-item8.json；保底定为提交案、主案不再续传，SUBMISSION-DRAFT/README 已更新；剩 profile/GitHub推仓/demo视频，建议停守护。
@@ -134,4 +135,4 @@
 - 剩余短板：①devnet 已部署、纵切 8/8 全过（第222轮）；②demo 视频未录
   （前端离线镜面已备，纵切证据已齐可录）；
   ④build.magicblock.app profile/报名卡用户 Telegram 确认；
-  ⑤GitHub 本地仓已建（首提交 a2e7a69）未推（提交表单必填，待窗口）。
+  ⑤GitHub 已推公开仓 ZhangHaozhi001/vault-reveal，main=31dea93（第225轮 ls-remote 复核=本地 HEAD）。
