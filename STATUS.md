@@ -1,5 +1,6 @@
-# Vault Reveal 保底状态（2026-12-19 03:43 CST 更新）
+# Vault Reveal 保底状态（2026-12-19 03:44 CST 更新）
 
+- 最新（第223轮，2026-12-19 03:44 CST）：与222轮重叠轮独立复核纵切8/8（room1797621784 verdict全pass、HEAD bb60730、无remote），未重跑未花币；出口转快窗（中继8899 2.6s/直连devnet 2.8s getHealth ok），gh登录有效但 vault-reveal 仓不存在、须新建仓推（留主会话趁快窗）；剩 profile/GitHub推仓/demo视频，建议停守护。
 - 最新（第222轮，2026-12-19 03:43 CST）：纵切 8/8 全过！双中继重拉（8899 pid 15625/8901 pid 15626），第一跑 room1797620459 item1-6 pass、item7 commit超60s窗口拒（Custom 6007）；第二跑 room1797621784 EXIT 0 item1-8 全 pass（target=327、item7房1797621785 phase=5退款1000、item8前端就绪），证据 evidence/slice-evidence-room1797621784-item8.json；保底定为提交案、主案不再续传，SUBMISSION-DRAFT/README 已更新；剩 profile/GitHub推仓/demo视频，建议停守护。
 - 最新（第221轮，2026-12-19 02:32 CST）：VM约02:17重启双中继消失未监听；直连慢窗重开（devnet 31.2s/magicblock 39.1s getHealth ok），program executable=true源头回读（slot 534511615）；目录清单触发执行风险通知，本轮未运行中继/slice/deploy脚本、未花币，须用户明确批准后下一轮立即fresh slice；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
 - 最新（第220轮，2026-12-19 02:02 CST）：双中继存活实听（8899 pid 2144/8901 pid 2145），四路探出口全死（双中继100s超时、双直连150s超时，均rc=28 HTTP000），第219轮慢窗复死后仍无窗口；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
