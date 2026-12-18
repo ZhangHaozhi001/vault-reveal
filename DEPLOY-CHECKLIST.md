@@ -27,29 +27,29 @@
 
 ## 1. 构建与部署（devnet）
 
-- [ ] `anchor build`（anchor 1.0.2，工具链
+- [x] `anchor build`（anchor 1.0.2，工具链
       ~/workspace/solana-blitz-v11/toolchain/anchor-root/bin/anchor；
       CARGO_HOME 指向 toolchain/cargo-home2，tuna 源已在 .cargo/）。
-- [ ] 核对 IDL 生成、declare_id 与 Anchor.toml 的 program ID 一致
-      （骨架占位 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi，
+- [x] 核对 IDL 生成、declare_id 与 Anchor.toml 的 program ID 一致
+      （7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi，已部署 devnet，
       keypair 在 target/deploy/vault_reveal-keypair.json）。
-- [ ] `node client/deploy.js`（自研 loader-v3 驱动：每批 20 块新鲜
+- [x] `node client/deploy.js`（自研 loader-v3 驱动：每批 20 块新鲜
       blockhash + 18KB 切片字节验 + 逐批落盘；勿用 anchor/solana CLI
       deploy，其约 30 秒 RPC 超时扛不住本出口）。部署后脚本回读
       executable 才报 DEPLOYED，再 Explorer 查 programdata 租金。
-- [ ] 记 program ID + 部署 tx 进提交材料（链上地址字段的集成证据）。
+- [x] 记 program ID + 部署 tx 进提交材料（SUBMISSION-DRAFT.md 已含 Explorer 链接）。
 
 ## 2. 纵切验收（一整局真跑通才算，逐项留证据）
 
-1. [ ] create_room + 4 席 join_seat（至少 2 个独立钱包真人席，其余可
+1. [x] create_room + 4 席 join_seat（至少 2 个独立钱包真人席，其余可
        明示 bot 训练席，走同一 join 入口）。
-2. [ ] delegate_seat ×4 → delegate_room（席位先于房间） 进公开 ER 成功，Explorer/ER
+2. [x] delegate_seat ×4 → delegate_room（席位先于房间） 进公开 ER 成功，Explorer/ER
        RPC 可查委托状态。
-3. [ ] start_commit → 4 席 commit_guess（哈希上链、奖池=400）。
-4. [ ] reveal_guess ×4 验哈希通过；错 salt/错 guess 被拒实测一次。
-5. [ ] request_vrf 发出、回调返回、target 落账、结算分池正确
+3. [x] start_commit → 4 席 commit_guess（哈希上链、奖池=400）。
+4. [x] reveal_guess ×4 验哈希通过；错 salt/错 guess 被拒实测一次。
+5. [x] request_vrf 发出、回调返回、target 落账、结算分池正确
        （手算最近者/并列/余数与链上 final_equity 对账）。
-6. [ ] undelegate_all 回 base layer 成功，公开证据 Explorer 可查。
+6. [x] undelegate_all 回 base layer 成功，公开证据 Explorer 可查。
 7. [ ] 异常路各测一次（可新开 room）：commit 不满 2 人超时作废退款；
        不揭晓者没收；VRF 超时作废退款（等 300 秒或改常量测后改回）。
 8. [ ] 前端一键进局、60 秒内打完一局、结算页直达带 devnet 参数的

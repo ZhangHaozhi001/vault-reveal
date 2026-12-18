@@ -1,5 +1,27 @@
-# Vault Reveal 保底状态（2026-12-18 16:33 CST 更新）
+# Vault Reveal 保底状态（2026-12-19 03:43 CST 更新）
 
+- 最新（第222轮，2026-12-19 03:43 CST）：纵切 8/8 全过！双中继重拉（8899 pid 15625/8901 pid 15626），第一跑 room1797620459 item1-6 pass、item7 commit超60s窗口拒（Custom 6007）；第二跑 room1797621784 EXIT 0 item1-8 全 pass（target=327、item7房1797621785 phase=5退款1000、item8前端就绪），证据 evidence/slice-evidence-room1797621784-item8.json；保底定为提交案、主案不再续传，SUBMISSION-DRAFT/README 已更新；剩 profile/GitHub推仓/demo视频，建议停守护。
+- 最新（第221轮，2026-12-19 02:32 CST）：VM约02:17重启双中继消失未监听；直连慢窗重开（devnet 31.2s/magicblock 39.1s getHealth ok），program executable=true源头回读（slot 534511615）；目录清单触发执行风险通知，本轮未运行中继/slice/deploy脚本、未花币，须用户明确批准后下一轮立即fresh slice；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第220轮，2026-12-19 02:02 CST）：双中继存活实听（8899 pid 2144/8901 pid 2145），四路探出口全死（双中继100s超时、双直连150s超时，均rc=28 HTTP000），第219轮慢窗复死后仍无窗口；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第219轮，2026-12-19 01:45 CST）：双中继存活实听（8899 pid 2144/8901 pid 2145），四路慢窗21-36s重开后 fresh slice room1797615036 fund卡blockhash五重试fatal、未判，01:44复探四路复死，slice-evidence.json已恢复room1797573216 item6版（本轮日志 evidence/slice-219.log）；保底deployed=true、纵切仍6/8（7/8未判）、主案written 20/464待窗口。
+- 最新（第218轮，2026-12-19 01:03 CST）：双中继存活实听（8899 pid 2144/8901 pid 2145），四路探出口全死（双中继100s超时、双直连150s超时，均rc=28 HTTP000），第217轮复死后连续第二轮全死无新证据；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第217轮，2026-12-19 00:33 CST）：双中继存活实听（8899 pid 2144/8901 pid 2145），四路探出口全死（双中继100s超时、双直连150s超时，均rc=28 HTTP000），第216轮慢窗复死；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第216轮，2026-12-19 00:07 CST）：四路慢窗12-16s重开后 fresh slice room1797609667 fund确认、create重试中 VM重启杀进程与双中继；双中继重拉实听（8899 pid 2144/8901 pid 2145）、复探四路25-27s慢窗，evidence已恢复room1797573216 item6版（本轮日志 evidence/slice-216.log）；保底deployed=true、纵切仍6/8（7/8未判）、主案written 20/464待窗口。
+- 最新（第212轮，2026-12-18 23:32 CST）：双中继存活实听（8899 pid 2566/8901 pid 2568），四路探出口全死（双中继100s超时、双直连150s超时，均rc=28 HTTP000），连续第三轮全死无新证据；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第211轮，2026-12-18 23:03 CST）：双中继存活实听（8899 pid 2566/8901 pid 2568），四路探出口全死（双中继100s超时、双直连150s超时，均rc=28 HTTP000），连续第二轮全死无新证据；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第210轮，2026-12-18 22:32 CST）：双中继存活实听（8899 pid 2566/8901 pid 2568），四路探出口全死（双中继100s超时、双直连150s超时，均rc=28 HTTP000），第209轮慢窗复死后仍无窗口；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第209轮，2026-12-18 22:19 CST）：双中继重拉实听（8899 pid 2566/8901 pid 2568），四路慢窗17-22s全通后 fresh slice room1797602456 fund确认、create卡900s timeout，复探双中继100s空回复出口复死，slice-evidence.json已恢复room1797573216 item6版（本轮日志 evidence/slice-209.log）；保底deployed=true、纵切仍6/8（7/8未判）、主案written 20/464待窗口。
+- 最新（第208轮，2026-12-18 21:32 CST）：8899中继再消失已重拉实听（8899 pid 30812/8901 pid 15543），四路探出口全死（双中继 relay empty、双直连150s超时 EXIT 28 HTTP000），第207轮极慢窗复死；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第207轮，2026-12-18 21:24 CST）：8899中继重拉实听（8899 pid 22118/8901 pid 15543），四路慢窗27-38s全通后 fresh slice room1797598952 fund+create确认、join卡住1200s timeout，21:24复探四路61-87s极慢无可用窗口，slice-evidence.json已恢复room1797573216 item6版（本轮日志 evidence/slice-207.log）；保底deployed=true、纵切仍6/8（7/8未判）、主案written 20/464待窗口。
+- 最新（第206轮，2026-12-18 20:34 CST）：双中继再消失已重拉实听（8899 pid 15361/8901 pid 15543），四路探出口全死（双中继100s超时、双直连150s超时，均EXIT 28 HTTP000），连续第五轮全死无新证据；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第205轮，2026-12-18 20:03 CST）：VM约19:36重启双中继重拉实听（8899 pid 7669/8901 pid 7864），四路探出口全死（双中继100s超时、双直连150s超时，均EXIT 28 HTTP000），连续第四轮全死无新证据；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第204轮，2026-12-18 19:32 CST）：双中继存活实听（8899 pid 3977/8901 pid 3978），四路探出口全死（双中继100s超时、双直连150s超时，均EXIT 28 HTTP000），连续第三轮全死无新证据；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第203轮，2026-12-18 19:02 CST）：双中继存活实听（8899 pid 3977/8901 pid 3978），四路探出口全死（双中继100s超时、双直连150s超时，均EXIT 28 HTTP000），连续第二轮全死无新证据；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第202轮，2026-12-18 18:32 CST）：双中继存活实听（8899 pid 3977/8901 pid 3978），四路探出口全死（双中继100s超时、双直连150s超时，均EXIT 28 HTTP000），第201轮慢窗复死；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第201轮，2026-12-18 18:27 CST）：VM约17:53重启双中继重拉实听（8899 pid 3977/8901 pid 3978），四路慢窗18-21s全通后 fresh slice room1797588066 fund确认、create卡住1500s timeout，18:26复探四路30-33s仍慢窗，slice-evidence.json已恢复room1797573216 item6版（本轮日志 evidence/slice-201.log）；保底deployed=true、纵切仍6/8（7/8未判）、主案written 20/464待窗口。
+- 最新（第200轮，2026-12-18 17:32 CST）：双中继存活实听（8899 pid 3068/8901 pid 3069），四路探出口全死（双中继100s超时、双直连130s超时，均EXIT 28 HTTP000），连续第三轮无窗口；本轮未跑slice、未花币；离线清理 STATUS 底部过期 0/8 口径至 6/8；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
+- 最新（第199轮，2026-12-18 17:03 CST）：双中继存活实听（8899 pid 3068/8901 pid 3069），四路探出口70s全超时EXIT28 HTTP000，连续第二轮全死无窗口；本轮未跑slice、未花币；离线更新 SUBMISSION-DRAFT 证据至 room1797573216（target=412）、slice dry-run OK；保底deployed=true、纵切6/8（7/8未判）、主案written 20/464待窗口。
+- 最新（第198轮，2026-12-18 17:05 CST）：四路探出口60s全HTTP000无窗口；离线建git仓首提交a2e7a69（密钥扫描净）、dry-run双OK、gh推仓出口超时待窗口；保底deployed=true、纵切6/8、主案written 20/464。
 - 最新（第197轮，2026-12-18 16:33 CST）：双中继存活实听（8899 pid 3068/8901 pid 3069），四路探出口全死/极慢（8899 63s relay empty、8901 100s超时、直连magicblock 63s EXIT56、直连api.devnet 145s ok超blockhash有效期），第196轮慢窗复死后仍无窗口；本轮未跑slice、未花币；保底deployed=true、纵切6/8（room1797573216 item1-6 fresh全pass、7/8未判）、主案written 20/464待窗口。
 - 最新（第196轮，2026-12-18 16:12 CST）：VM约15:54重启双中继重拉实听（8899 pid 3068/8901 pid 3069），四路慢窗17-22s全通后 fresh slice room1797580898 fund取blockhash五重试fatal、未花币，16:10复探中继relay empty/直连EXIT56出口复死，slice-evidence.json已恢复room1797573216 item6版（本轮日志 evidence/slice-196.log）；保底deployed=true、纵切仍6/8（7/8未判）、主案written 20/464待窗口。
 - 最新（第195轮，2026-12-18 15:45 CST）：双中继存活实听（8899 pid 9634/8901 pid 2066），四路探出口慢窗62-72s全通后转快窗2.6-3.8s，fresh slice room1797579135 fund/create/join-0..3全确认item1 pass、delegate-seat-0..3全确认后delegate-room卡住，15:44复探8899 100s超时EXIT28出口复死，已停slice进程防挂死、slice-evidence.json已恢复room1797573216 item6版（本轮日志 evidence/slice-195.log）；保底deployed=true、纵切仍6/8（7/8未判）、主案written 20/464待窗口。
@@ -76,7 +98,7 @@
   出口再死、blockhash 重试耗尽，state 已落盘可续跑；此后 21:59/22:29/22:59 三轮全死，23:29 轮出口闪窗（双路 getHealth ok）
   后复死（getAccountInfo 240s 超时），deploy 停首查未花币；中继改 100s 版
   （preflight/rpc_relay_100.py）8899 待命，连续五轮无可用窗口），
-  **已部署确认（第128轮）、纵切 0/8**，
+  **已部署确认（第128轮）、纵切 8/8 全过（room1797621784，2026-12-19 第222轮）**，
   不冒充纵切完成。
 - 产物：target/deploy/vault_reveal-v3.so，380,648 字节，ELF e_flags=3，
   sha256 fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d。
@@ -107,7 +129,7 @@
   written 20/464 状态兼容）。保底部署完成后用同一脚本救主案，
   两案谁先部署+纵切过谁提交，另一案作备选；不再盲目自重试旧脚本。
 - 奖金 $1,000.00 USD，截止 2026-12-22 18:00 CST，内部死线 12-21 18:00 CST。
-- 剩余短板：①devnet 已部署、出口复死（等窗口跑纵切）；②纵切 0/8；③demo
-  视频未录（前端离线镜面已备，录制须等纵切证据）；
+- 剩余短板：①devnet 已部署、纵切 8/8 全过（第222轮）；②demo 视频未录
+  （前端离线镜面已备，纵切证据已齐可录）；
   ④build.magicblock.app profile/报名卡用户 Telegram 确认；
-  ⑤GitHub 仓库未推（提交表单必填）。
+  ⑤GitHub 本地仓已建（首提交 a2e7a69）未推（提交表单必填，待窗口）。

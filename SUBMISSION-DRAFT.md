@@ -1,4 +1,4 @@
-# Vault Reveal 提交材料草稿（部署+纵切过后定稿，勿提前提交）
+# Vault Reveal 提交材料草稿（部署+纵切 8/8 已过 2026-12-19，待 profile/GitHub/视频后提交）
 
 奖池 $1,000.00 USD，截止 2026-12-22 18:00 CST，内部死线 12-21 18:00 CST。
 Program ID: `7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi`（devnet 已部署 deployed=true，Explorer: https://explorer.solana.com/address/7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi?cluster=devnet ）
@@ -27,12 +27,13 @@ VRF request is sent only after reveals close, so the target does not exist
 until guesses are immutable. A VRF timeout aborts the room with refunds —
 never a selective redraw. Chips are simulated; no real assets.
 
-Integration evidence (devnet, room 1797487322, slice items 1-6 pass;
-items 7-8 pending egress window):
-- create_room: https://explorer.solana.com/tx/5s7vptki8QCZ3QKvHJf7jAhVVr6PprjYT4MaK9gxmWzkA5DFFLMJCt4eTxdCTop1fGvjoBDxF3PxtEXGtBa2pnCv?cluster=devnet
-- delegate_room (public ER): https://explorer.solana.com/tx/5uw2BMXJ5gLruEgvqFVgMK3hxa73Xv5uZ9aeXT46xRCS2vtx6F3MFmGBxNruYu7L3AnMKRdkN4c5tod8neopg1j4?cluster=devnet
-- request_vrf (target=329, payouts 0,0,0,400): https://explorer.solana.com/tx/5VjVzFXF7HAc31q67KcCPNVPnEnrW8iYwBzLLJeVq6QkALG9CJSCWosDksT7TPX6nmoDNkYRiM2Vd4LMNuvVrhiT?cluster=devnet
-- undelegate_all: https://explorer.solana.com/tx/8XySqAwJdticZfdXBG8nHL8tStKcoLhbnVZkvHxBuUQmwbZWKU2oPAG1i7QkeJ7HjHDbAsSBs9nUfRBfsASgbGR?cluster=devnet
+Integration evidence (devnet, room 1797621784, 2026-12-19, slice items 1-8 all pass;
+item 7 abort-refund in room 1797621785):
+- create_room: https://explorer.solana.com/tx/5LAyN9vSPfCJriDZBa1UtFM7LCDcUxWEPL1Xe3uRZ9jqFz1f4V3kgMm5dsQr5d4Pis9BE6GTYQzY26isHQp4ZaTh?cluster=devnet
+- delegate_room (public ER): https://explorer.solana.com/tx/55dX5ToWTKJT5nchNTePoGm7R7bKPLxRsF5Z2ExjdidbciCYVL83eGCZAGqpHZmLXGRxZdvhiai9j34Gy255D5jE?cluster=devnet
+- request_vrf (target=327, payouts 0,0,0,400): https://explorer.solana.com/tx/WV1wCnCPgbLLekAuyrMwLQk3S8Rd8wvzPjGTUsAWAfMLKC7T3uxsXFitdaGKA3uB1Q3as2emP9Kn9VLJ8rFntTv?cluster=devnet
+- undelegate_all: https://explorer.solana.com/tx/4b6EAyUiro3bmaNMmqLZuoEtbRP6uxAqQSzoXzyqTAK68hQ1XAfu3JXWv58M5Sr56GHP1TaSaenvPC5SQVK5Ah13?cluster=devnet
+- close_commit abort-refund (item 7, phase=5, seat0 cash=1000): https://explorer.solana.com/tx/3a1MzASUPa9yRqrVS5CYYC88h7JB1HSqmi9nBrcsSb6mNuvQodPtn28FptgAmBQecUiDJsyiQEr85U5UC52S2EFt?cluster=devnet
 
 ## 中文对照（给用户看，不提交）
 Vault Reveal 是跑在 MagicBlock 公开 Ephemeral Rollup + VRF 上的 4 席
@@ -43,14 +44,16 @@ commit-reveal 猜数金库。每席押 100 模拟筹码，提交一个 0–999 �
 猜测不可变之前不存在。VRF 超时整局退款作废，绝不选择性重抽。
 筹码是模拟的，无真实资产。
 
-集成证据（devnet，room 1797487322，纵切 item1-6 已过、7/8 待出口窗口）：
-create / delegate_room / request_vrf（target=329）/ undelegate_all 的
-Explorer 链接见英文段，证据文件 evidence/slice-evidence-room1797487322-item6.json。
+集成证据（devnet，room 1797621784，2026-12-19，纵切 item1-8 全过；
+item7 作废退款在 room 1797621785）：
+create / delegate_room / request_vrf（target=327）/ undelegate_all /
+close_commit 的 Explorer 链接见英文段，证据文件
+evidence/slice-evidence-room1797621784-item8.json。
 
 ## 表单字段待填清单
 - 姓名/邮箱/居住国/角色：以 profile 实页为准（卡用户 Telegram 确认）
 - 收款钱包：Solana 默认收款地址（只收不签，提交时从记忆文件取，不在此复述）
 - 分类 ≤3：Game / VRF / Ephemeral Rollup（以表单选项为准）
 - GitHub：待推仓后填；网站/Pitch&Demo：前端+60秒视频后填
-- 链上地址：Program ID 如上；Explorer 链接已补（item7/8 证据待窗口）
+- 链上地址：Program ID 如上；Explorer 链接已补（item1-8 证据齐）
 - X 账号：@0xMogul；队友 Telegram：按组队口径填

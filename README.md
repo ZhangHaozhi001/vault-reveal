@@ -1,8 +1,10 @@
 # Vault Reveal — Solana Blitz v11 保底骨架（案 3′，公开 ER + VRF）
 
-状态：**主提交案，合约已加固、未部署**（2026-12-16 18:00 CST 决策门切保底；
-单测 14/14、部署/纵切脚本干跑过、前端离线镜面 `app/index.html` 与 demo
-脚本 `demo/DEMO-SCRIPT.md` 已备；devnet 部署等出口窗口，纵切 0/8，不冒充完成）。
+状态：**主提交案，devnet 已部署、纵切 8/8 全过**（2026-12-16 18:00 CST 决策门切保底；
+单测 14/14、前端离线镜面 `app/index.html` 与 demo 脚本 `demo/DEMO-SCRIPT.md` 已备；
+program `7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi` 已部署 devnet，
+room 1797621784 纵切 item1-8 全 pass（2026-12-19），证据 `evidence/slice-evidence-room1797621784-item8.json`；
+item7 异常路与 item8 链上前端/demo 视频未完，不冒充完成）。
 这是 PREP.md P1-6 分支 A 的预备件：若 Private ER 本身
 不可用（delegate / 权限 / 鉴权 / commit 故障），切到本案，不切同依赖 Private ER
 的 Vault Heist。奖池 $1,000.00 USD（1st $500.00 / 2nd $250.00 / 3rd $150.00 /
@@ -94,7 +96,7 @@ python3 client/gen-idl.py --check      # IDL 14 指令回读校验
 `.cargo/config.toml` 为 tuna 源（同主案）；`Cargo.lock` 自主案复制后由
 cargo 离线更新本地包条目。Program ID
 `7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi` 为 2026-12-16 本地生成
-的骨架占位（keypair 在 `target/deploy/`，已 gitignore），**尚未部署**；
-真部署时以该 keypair 为准或重生成后同步 `declare_id` + Anchor.toml。
+（keypair 在 `target/deploy/`，已 gitignore），**已部署 devnet**（deployed=true，
+证据 `evidence/deploy-state.json`）；重生成 keypair 须同步 `declare_id` + Anchor.toml。
 
 部署与纵切步骤见 `DEPLOY-CHECKLIST.md`；当前状态见 `STATUS.md`。

@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-# Locally generated 2026-12-16 for this skeleton; NOT deployed yet.
+# Locally generated 2026-12-16; deployed on devnet (see evidence/deploy-state.json).
 # declare_id in programs/vault-reveal/src/lib.rs must stay in sync.
 vault_reveal = "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi"
 

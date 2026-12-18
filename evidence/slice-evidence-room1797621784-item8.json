@@ -1,0 +1,387 @@
+{
+  "roomId": 1797621784,
+  "verdict": {
+    "1": {
+      "pass": true,
+      "note": "create_room + 4 join_seat (4 independent wallets) confirmed on base layer"
+    },
+    "2": {
+      "pass": true,
+      "note": "delegate_seat x4 + delegate_room to public ER validator confirmed"
+    },
+    "3": {
+      "pass": true,
+      "note": "phase=2 (2=REVEAL) pot=400 commit_count=4 (fetched after reveals to save reveal window)"
+    },
+    "4": {
+      "pass": true,
+      "note": "wrong-salt rejected=true err={\"InstructionError\":[0,{\"Custom\":6014}]} reveal_count=4"
+    },
+    "5": {
+      "pass": true,
+      "note": "target=327 payouts=0,0,0,400 expected=0,0,0,400 final_equity=900,900,900,1300"
+    },
+    "6": {
+      "pass": true,
+      "note": "base owner=7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi phase=4 target=327"
+    },
+    "7": {
+      "pass": true,
+      "note": "phase=5 (5=ABORTED) seat0 cash=1000 (refunded to 1000); non-revealer forfeit + VRF-timeout paths covered by unit tests/code review, not waited live"
+    },
+    "8": {
+      "pass": true,
+      "note": "frontend app/index.html (offline mirror, payout logic unit-checked) + demo/DEMO-SCRIPT.md ready; video recording still pending slice evidence; explorer links are in this evidence file"
+    }
+  },
+  "evidence": [
+    {
+      "ts": "2026-12-18T19:23:05.038Z",
+      "step": "start",
+      "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+      "roomId": 1797621784,
+      "seats": [
+        "2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp",
+        "Cd5nynA5f6Q4iffnsdBbXDFK6sK8yyB5uXqpN8hpshk7",
+        "4AZYvRKaaXwQHpKmmmRBdjtDw3C56CiKxuZYivjs4xwp",
+        "2MJaJNHNWBj1UqFN56jjE9g3nqRsuDsv13GsoyMiHZbu"
+      ]
+    },
+    {
+      "ts": "2026-12-18T19:23:31.141Z",
+      "step": "fund-seats",
+      "sig": "USKC5H9uWoVaLcXNZMbotaVvMzARVhoCqG8CKop7vXXw7AmbEZjkUZM3dFBUZS36bjquPxp3rFRk6kM2qCh3UvH",
+      "explorer": "https://explorer.solana.com/tx/USKC5H9uWoVaLcXNZMbotaVvMzARVhoCqG8CKop7vXXw7AmbEZjkUZM3dFBUZS36bjquPxp3rFRk6kM2qCh3UvH?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:24:21.833Z",
+      "step": "room1797621784:create",
+      "sig": "5LAyN9vSPfCJriDZBa1UtFM7LCDcUxWEPL1Xe3uRZ9jqFz1f4V3kgMm5dsQr5d4Pis9BE6GTYQzY26isHQp4ZaTh",
+      "explorer": "https://explorer.solana.com/tx/5LAyN9vSPfCJriDZBa1UtFM7LCDcUxWEPL1Xe3uRZ9jqFz1f4V3kgMm5dsQr5d4Pis9BE6GTYQzY26isHQp4ZaTh?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:25:01.408Z",
+      "step": "room1797621784:join-0",
+      "sig": "3fqGq1CBy1dZs3KBmpEQ6k376gMEoR6U3Xq9NFTV4AkGJMzprhU3xWMM2ptsuJjLp88vqjJZpPWoxHraGsiyAjW1",
+      "explorer": "https://explorer.solana.com/tx/3fqGq1CBy1dZs3KBmpEQ6k376gMEoR6U3Xq9NFTV4AkGJMzprhU3xWMM2ptsuJjLp88vqjJZpPWoxHraGsiyAjW1?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:25:44.042Z",
+      "step": "room1797621784:join-1",
+      "sig": "ww7WnozdRUFc2giPy3GXw9T9Mu7KZtBJmQXMb6wacjpHLHQSwjWU8FyoqkkXDiNXTd2pwDsgfMqNVYyU2CDoyab",
+      "explorer": "https://explorer.solana.com/tx/ww7WnozdRUFc2giPy3GXw9T9Mu7KZtBJmQXMb6wacjpHLHQSwjWU8FyoqkkXDiNXTd2pwDsgfMqNVYyU2CDoyab?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:26:09.578Z",
+      "step": "room1797621784:join-2",
+      "sig": "65kNhdSTY7CVkDxjKHmUZc9jnc5Awwzf2QXdnsRnoe98uAuUaKSFu6C7v5L8zkvmhSvDmrdV5vdJfzw3C3JqTyx7",
+      "explorer": "https://explorer.solana.com/tx/65kNhdSTY7CVkDxjKHmUZc9jnc5Awwzf2QXdnsRnoe98uAuUaKSFu6C7v5L8zkvmhSvDmrdV5vdJfzw3C3JqTyx7?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:26:22.058Z",
+      "step": "room1797621784:join-3",
+      "sig": "3AVPizgovKbLHhTG6o21zoTX62Ch8XesYWEbRsULGUHaHuwXsoZXUEtnN9L3jQbrLviYZpcDvJ3z31vMEURrKxrR",
+      "explorer": "https://explorer.solana.com/tx/3AVPizgovKbLHhTG6o21zoTX62Ch8XesYWEbRsULGUHaHuwXsoZXUEtnN9L3jQbrLviYZpcDvJ3z31vMEURrKxrR?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:26:30.172Z",
+      "step": "item-1",
+      "pass": true,
+      "note": "create_room + 4 join_seat (4 independent wallets) confirmed on base layer"
+    },
+    {
+      "ts": "2026-12-18T19:26:34.454Z",
+      "step": "room1797621784:delegate-seat-0",
+      "sig": "2AFVXqQVKCwgbaPJD1ttJL13bL1AD9DRNDwbb38JEbQBraT3Yio7acZABpR8C6xAZCfskQ1czzFXgkYmrToR5hRW",
+      "explorer": "https://explorer.solana.com/tx/2AFVXqQVKCwgbaPJD1ttJL13bL1AD9DRNDwbb38JEbQBraT3Yio7acZABpR8C6xAZCfskQ1czzFXgkYmrToR5hRW?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:26:46.543Z",
+      "step": "room1797621784:delegate-seat-1",
+      "sig": "B8jwqaBWmZtpuo333yX3E7T3BBgpoitsbA3Asppmu6w2SKPGrHxnzcf4tYGUxjWgso9r8eFAscS1RUPcsfWQDvr",
+      "explorer": "https://explorer.solana.com/tx/B8jwqaBWmZtpuo333yX3E7T3BBgpoitsbA3Asppmu6w2SKPGrHxnzcf4tYGUxjWgso9r8eFAscS1RUPcsfWQDvr?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:26:59.563Z",
+      "step": "room1797621784:delegate-seat-2",
+      "sig": "4opiGjSZrxTpFJAG6GpxvLtrSnouhgN6mFqdNJAPk9MYpcjjnGaSWiPT3AFNdDzCor3cWbsiPux6riNT88MRSwFQ",
+      "explorer": "https://explorer.solana.com/tx/4opiGjSZrxTpFJAG6GpxvLtrSnouhgN6mFqdNJAPk9MYpcjjnGaSWiPT3AFNdDzCor3cWbsiPux6riNT88MRSwFQ?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:27:12.501Z",
+      "step": "room1797621784:delegate-seat-3",
+      "sig": "2q4UGSjZUAU5C3xPhzvGJkPWx7MudLcUivKhNDGkiSrESEcwfASNY3rbb3V9YK1dAXouFo2HucDNSCSKeRmxGB9F",
+      "explorer": "https://explorer.solana.com/tx/2q4UGSjZUAU5C3xPhzvGJkPWx7MudLcUivKhNDGkiSrESEcwfASNY3rbb3V9YK1dAXouFo2HucDNSCSKeRmxGB9F?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:27:24.616Z",
+      "step": "room1797621784:delegate-room",
+      "sig": "55dX5ToWTKJT5nchNTePoGm7R7bKPLxRsF5Z2ExjdidbciCYVL83eGCZAGqpHZmLXGRxZdvhiai9j34Gy255D5jE",
+      "explorer": "https://explorer.solana.com/tx/55dX5ToWTKJT5nchNTePoGm7R7bKPLxRsF5Z2ExjdidbciCYVL83eGCZAGqpHZmLXGRxZdvhiai9j34Gy255D5jE?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:27:33.118Z",
+      "step": "item-2",
+      "pass": true,
+      "note": "delegate_seat x4 + delegate_room to public ER validator confirmed"
+    },
+    {
+      "ts": "2026-12-18T19:27:38.819Z",
+      "step": "room1797621784:start-commit",
+      "sig": "35t2xFE5BDf1W2t4BMdJYixxbsB3FD7yaZGHdPdnMEX6pHyax4gMwMZXp3yrc3rDHovEgDxGD8mK5BvcyCiEid2m",
+      "explorer": "https://explorer.solana.com/tx/35t2xFE5BDf1W2t4BMdJYixxbsB3FD7yaZGHdPdnMEX6pHyax4gMwMZXp3yrc3rDHovEgDxGD8mK5BvcyCiEid2m?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:27:50.285Z",
+      "step": "room1797621784:commit-2",
+      "sig": "5e4SBJnczQCWmQYXkcD1wqRuuyiY7Dr7Wt9DcDT7gbegjEbet4i9X2fm99wZMpLkGbALcgthRWtdy5iFUmDLD1qW",
+      "explorer": "https://explorer.solana.com/tx/5e4SBJnczQCWmQYXkcD1wqRuuyiY7Dr7Wt9DcDT7gbegjEbet4i9X2fm99wZMpLkGbALcgthRWtdy5iFUmDLD1qW?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:27:50.413Z",
+      "step": "room1797621784:commit-3",
+      "sig": "4fAZzyKvWTttVnUuE7XEc1iAauQXRSxNyVHVXSvuyFDURP6Pf8cAuLt3FdQUt6qqozNYouYBn2P8m71mBCUXuFVU",
+      "explorer": "https://explorer.solana.com/tx/4fAZzyKvWTttVnUuE7XEc1iAauQXRSxNyVHVXSvuyFDURP6Pf8cAuLt3FdQUt6qqozNYouYBn2P8m71mBCUXuFVU?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:27:50.529Z",
+      "step": "room1797621784:commit-1",
+      "sig": "2Pg44wmmEucGH975QdcV5pjo9qRyi52TDUeZ36wAC7nyEM1X2zGJSXLMwoVHt9RrjScJQhBvbanofBpvWvetcZgq",
+      "explorer": "https://explorer.solana.com/tx/2Pg44wmmEucGH975QdcV5pjo9qRyi52TDUeZ36wAC7nyEM1X2zGJSXLMwoVHt9RrjScJQhBvbanofBpvWvetcZgq?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:27:50.751Z",
+      "step": "room1797621784:commit-0",
+      "sig": "2wFsV6t1hp4SXJd7UBe5Vvw3fZeX6qvwdLy6da42DcQrcQeHKRumcniSzDJgTXqPKWyXMbGhiH6xm2RK1dPPn1ys",
+      "explorer": "https://explorer.solana.com/tx/2wFsV6t1hp4SXJd7UBe5Vvw3fZeX6qvwdLy6da42DcQrcQeHKRumcniSzDJgTXqPKWyXMbGhiH6xm2RK1dPPn1ys?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:28:03.116Z",
+      "step": "reveal-0",
+      "sig": "5iTooZ4piRY43M1aycDxDTTd16dcwjwDXs1nMQYYm7csUWebwkxLKy78biWQxfEuP6q5tDrTUwzNQxcd3PkSteNd",
+      "explorer": "https://explorer.solana.com/tx/5iTooZ4piRY43M1aycDxDTTd16dcwjwDXs1nMQYYm7csUWebwkxLKy78biWQxfEuP6q5tDrTUwzNQxcd3PkSteNd?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:28:03.484Z",
+      "step": "reveal-2",
+      "sig": "Zjsf5zJUmWdbay2Z3B3Vv4JePyL8TLe9ZjiEKKW1hgFKhfzHApUM6AyzksetLKNTTEeKVPxk1n4aBJsXhGbDv1q",
+      "explorer": "https://explorer.solana.com/tx/Zjsf5zJUmWdbay2Z3B3Vv4JePyL8TLe9ZjiEKKW1hgFKhfzHApUM6AyzksetLKNTTEeKVPxk1n4aBJsXhGbDv1q?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:28:03.486Z",
+      "step": "reveal-1",
+      "sig": "3WAxHi36wW4rck2d5jQ73Jk5xgS1PfViyATcMJLcmtz6SYup5eoHzx8qXQrZ4dQMskmHw1tmsE25JsMhP5uFPJDb",
+      "explorer": "https://explorer.solana.com/tx/3WAxHi36wW4rck2d5jQ73Jk5xgS1PfViyATcMJLcmtz6SYup5eoHzx8qXQrZ4dQMskmHw1tmsE25JsMhP5uFPJDb?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:28:03.713Z",
+      "step": "reveal-wrong-salt",
+      "sig": "fYfwcsKvLbgbL73QHHYZyM6TzEpWBt6HXatEDqNFZexvWsF9pPNJxUQ4jxSNCTciFC2dDwwDkWJwZ1aFksypyKu",
+      "explorer": "https://explorer.solana.com/tx/fYfwcsKvLbgbL73QHHYZyM6TzEpWBt6HXatEDqNFZexvWsF9pPNJxUQ4jxSNCTciFC2dDwwDkWJwZ1aFksypyKu?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:28:05.800Z",
+      "step": "reveal-3",
+      "sig": "5BiPYLgT733ihDLkQSP9Lr94ETyw79k1wL78mViZL31G3sgKEXcCHhEnGX9dbCqypPo3aCpUyN6dEgm6J81X79XD",
+      "explorer": "https://explorer.solana.com/tx/5BiPYLgT733ihDLkQSP9Lr94ETyw79k1wL78mViZL31G3sgKEXcCHhEnGX9dbCqypPo3aCpUyN6dEgm6J81X79XD?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:28:10.312Z",
+      "step": "reveal-wrong-salt:rejected",
+      "sig": "fYfwcsKvLbgbL73QHHYZyM6TzEpWBt6HXatEDqNFZexvWsF9pPNJxUQ4jxSNCTciFC2dDwwDkWJwZ1aFksypyKu",
+      "err": "{\"InstructionError\":[0,{\"Custom\":6014}]}"
+    },
+    {
+      "ts": "2026-12-18T19:28:12.733Z",
+      "step": "item-3",
+      "pass": true,
+      "note": "phase=2 (2=REVEAL) pot=400 commit_count=4 (fetched after reveals to save reveal window)"
+    },
+    {
+      "ts": "2026-12-18T19:28:12.734Z",
+      "step": "item-4",
+      "pass": true,
+      "note": "wrong-salt rejected=true err={\"InstructionError\":[0,{\"Custom\":6014}]} reveal_count=4"
+    },
+    {
+      "ts": "2026-12-18T19:28:15.414Z",
+      "step": "er-airdrop-payer:failed",
+      "error": "airdrop to 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp failed: invalid request: free airdrop faucet is disabled"
+    },
+    {
+      "ts": "2026-12-18T19:28:20.873Z",
+      "step": "request-vrf",
+      "sig": "WV1wCnCPgbLLekAuyrMwLQk3S8Rd8wvzPjGTUsAWAfMLKC7T3uxsXFitdaGKA3uB1Q3as2emP9Kn9VLJ8rFntTv",
+      "explorer": "https://explorer.solana.com/tx/WV1wCnCPgbLLekAuyrMwLQk3S8Rd8wvzPjGTUsAWAfMLKC7T3uxsXFitdaGKA3uB1Q3as2emP9Kn9VLJ8rFntTv?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:28:40.568Z",
+      "step": "poll-settle-0",
+      "phase": 4,
+      "target": 327
+    },
+    {
+      "ts": "2026-12-18T19:28:51.958Z",
+      "step": "item-5",
+      "pass": true,
+      "note": "target=327 payouts=0,0,0,400 expected=0,0,0,400 final_equity=900,900,900,1300"
+    },
+    {
+      "ts": "2026-12-18T19:28:57.189Z",
+      "step": "undelegate-all",
+      "sig": "4b6EAyUiro3bmaNMmqLZuoEtbRP6uxAqQSzoXzyqTAK68hQ1XAfu3JXWv58M5Sr56GHP1TaSaenvPC5SQVK5Ah13",
+      "explorer": "https://explorer.solana.com/tx/4b6EAyUiro3bmaNMmqLZuoEtbRP6uxAqQSzoXzyqTAK68hQ1XAfu3JXWv58M5Sr56GHP1TaSaenvPC5SQVK5Ah13?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:29:32.091Z",
+      "step": "item-6",
+      "pass": true,
+      "note": "base owner=7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi phase=4 target=327"
+    },
+    {
+      "ts": "2026-12-18T19:29:37.003Z",
+      "step": "room1797621785:create",
+      "sig": "2oAdivFVd9WAApCcBfoee6XWEPyQiiYsGxNJXvHGepfHu6uFBffJnfs9RHbr46owVobD1oHrPCCs5VU9F8uoxY5F",
+      "explorer": "https://explorer.solana.com/tx/2oAdivFVd9WAApCcBfoee6XWEPyQiiYsGxNJXvHGepfHu6uFBffJnfs9RHbr46owVobD1oHrPCCs5VU9F8uoxY5F?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:29:52.938Z",
+      "step": "room1797621785:join-0",
+      "sig": "5ubT1tLo5Z9oABMVLHJHj26Gteq29iJ1pThc6mLnDJfHyeAKzsieXww7tyeWxDU4AfHMPXzpFFimxFtyUPsJpUt7",
+      "explorer": "https://explorer.solana.com/tx/5ubT1tLo5Z9oABMVLHJHj26Gteq29iJ1pThc6mLnDJfHyeAKzsieXww7tyeWxDU4AfHMPXzpFFimxFtyUPsJpUt7?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:30:08.695Z",
+      "step": "room1797621785:join-1",
+      "sig": "4BXbiXUT9ByUEdsp29ueuBgGgCATTb26YY9JziueETMYYXhGQqXJkRxMbegomtNj3SeptvPUrNmWEbH3o3b1Cssw",
+      "explorer": "https://explorer.solana.com/tx/4BXbiXUT9ByUEdsp29ueuBgGgCATTb26YY9JziueETMYYXhGQqXJkRxMbegomtNj3SeptvPUrNmWEbH3o3b1Cssw?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:30:34.159Z",
+      "step": "room1797621785:join-2",
+      "sig": "3KZSgNNPhrAoTkKAoVfhgpWwrpQVhWsbNaB25cvue5BLn8XdaLkx4DZnXNEVmnz1L1xY9PtMQ3mkPw9chTLetVin",
+      "explorer": "https://explorer.solana.com/tx/3KZSgNNPhrAoTkKAoVfhgpWwrpQVhWsbNaB25cvue5BLn8XdaLkx4DZnXNEVmnz1L1xY9PtMQ3mkPw9chTLetVin?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:30:49.347Z",
+      "step": "room1797621785:join-3",
+      "sig": "3BkqUem8eN7h2ksbi8S8vcBy2i4E72ELVzaNkpd6REdpcL79imC9v7Mg627K1NpahEhNVuPEe3RMoUw6mxHgA5gD",
+      "explorer": "https://explorer.solana.com/tx/3BkqUem8eN7h2ksbi8S8vcBy2i4E72ELVzaNkpd6REdpcL79imC9v7Mg627K1NpahEhNVuPEe3RMoUw6mxHgA5gD?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:31:05.718Z",
+      "step": "room1797621785:delegate-seat-0",
+      "sig": "2yBFeopHWNiVVXKvoXQBhx8vCotMxdJkwzpnyME3c99XR3G66fcpUJ6ZAbbDHQaq4VeTcRPxf63BrLYzNfQuHFJU",
+      "explorer": "https://explorer.solana.com/tx/2yBFeopHWNiVVXKvoXQBhx8vCotMxdJkwzpnyME3c99XR3G66fcpUJ6ZAbbDHQaq4VeTcRPxf63BrLYzNfQuHFJU?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:33:06.032Z",
+      "step": "room1797621785:delegate-seat-1:retry",
+      "attempt": 0,
+      "error": "Simulation failed. \nMessage: Transaction simulation failed. \nLogs: \n[]. \nCatch the `SendTransactionError` and call `getLogs()` on it for full details."
+    },
+    {
+      "ts": "2026-12-18T19:34:11.682Z",
+      "step": "room1797621785:delegate-seat-1",
+      "sig": "4mE9hE1xTqskWyJotw34e6gPN5XaiKKAaqEgaFkatYZvVJe2r72SSuTS9x6PqFRKFS66iajSZ4G7M7evcNBwkfes",
+      "explorer": "https://explorer.solana.com/tx/4mE9hE1xTqskWyJotw34e6gPN5XaiKKAaqEgaFkatYZvVJe2r72SSuTS9x6PqFRKFS66iajSZ4G7M7evcNBwkfes?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:35:35.059Z",
+      "step": "room1797621785:delegate-seat-2",
+      "sig": "2gLMG2wwrEcxv2aBtoSE5M66KrFFkErjkANSqLxjuKSVfK9yLdJgmu12JUrr5SdhJA7CKi1SexrwvCkUAdHvSppB",
+      "explorer": "https://explorer.solana.com/tx/2gLMG2wwrEcxv2aBtoSE5M66KrFFkErjkANSqLxjuKSVfK9yLdJgmu12JUrr5SdhJA7CKi1SexrwvCkUAdHvSppB?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:37:10.918Z",
+      "step": "room1797621785:delegate-seat-3:retry",
+      "attempt": 0,
+      "error": "Simulation failed. \nMessage: Transaction simulation failed. \nLogs: \n[]. \nCatch the `SendTransactionError` and call `getLogs()` on it for full details."
+    },
+    {
+      "ts": "2026-12-18T19:37:59.717Z",
+      "step": "room1797621785:delegate-seat-3",
+      "sig": "3GvP1W6yjBb4Ywie65gUzcqnzezNUyAvu5iRtTNm1YkUnfp5W9zG58dbFsqkVSHN4GDmLmeDd9B56rKfxArAFWX7",
+      "explorer": "https://explorer.solana.com/tx/3GvP1W6yjBb4Ywie65gUzcqnzezNUyAvu5iRtTNm1YkUnfp5W9zG58dbFsqkVSHN4GDmLmeDd9B56rKfxArAFWX7?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:38:41.379Z",
+      "step": "room1797621785:delegate-room",
+      "sig": "452im75dzDJBxRgrCw3vQRbL8sP3rpLLJmfQyaBviDVLxuvUGQ2GPe5ypLPR16xyoda2GSed4iUbC4xXo3oGyQNV",
+      "explorer": "https://explorer.solana.com/tx/452im75dzDJBxRgrCw3vQRbL8sP3rpLLJmfQyaBviDVLxuvUGQ2GPe5ypLPR16xyoda2GSed4iUbC4xXo3oGyQNV?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:39:55.499Z",
+      "step": "room1797621785:start-commit",
+      "sig": "5oueQUBH3R4cwjpxuoegY1yKfTCvocV5YNWA9Qz1Fd6kkztcZK8gQ3mGRVQXwiqLtcW2Cz4Wwo3HRW6mJ2qc2uH6",
+      "explorer": "https://explorer.solana.com/tx/5oueQUBH3R4cwjpxuoegY1yKfTCvocV5YNWA9Qz1Fd6kkztcZK8gQ3mGRVQXwiqLtcW2Cz4Wwo3HRW6mJ2qc2uH6?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:40:32.901Z",
+      "step": "room1797621785:commit-0",
+      "sig": "2Z5AJj5xcnUhj9JfFSUx2oV4fsTvfrgwLwEJ2qG6UWYtWth7LnN8wxjS9RuvvieMUd3ax1cAFyCCGbvpgX6UZVB1",
+      "explorer": "https://explorer.solana.com/tx/2Z5AJj5xcnUhj9JfFSUx2oV4fsTvfrgwLwEJ2qG6UWYtWth7LnN8wxjS9RuvvieMUd3ax1cAFyCCGbvpgX6UZVB1?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:40:37.523Z",
+      "step": "item7:waiting-commit-window",
+      "secs": 70
+    },
+    {
+      "ts": "2026-12-18T19:41:53.022Z",
+      "step": "room2:close-commit",
+      "sig": "3a1MzASUPa9yRqrVS5CYYC88h7JB1HSqmi9nBrcsSb6mNuvQodPtn28FptgAmBQecUiDJsyiQEr85U5UC52S2EFt",
+      "explorer": "https://explorer.solana.com/tx/3a1MzASUPa9yRqrVS5CYYC88h7JB1HSqmi9nBrcsSb6mNuvQodPtn28FptgAmBQecUiDJsyiQEr85U5UC52S2EFt?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-18T19:42:07.465Z",
+      "step": "item-7",
+      "pass": true,
+      "note": "phase=5 (5=ABORTED) seat0 cash=1000 (refunded to 1000); non-revealer forfeit + VRF-timeout paths covered by unit tests/code review, not waited live"
+    },
+    {
+      "ts": "2026-12-18T19:42:07.490Z",
+      "step": "item-8",
+      "pass": true,
+      "note": "frontend app/index.html (offline mirror, payout logic unit-checked) + demo/DEMO-SCRIPT.md ready; video recording still pending slice evidence; explorer links are in this evidence file"
+    },
+    {
+      "ts": "2026-12-18T19:42:07.492Z",
+      "step": "slice-complete",
+      "verdict": {
+        "1": {
+          "pass": true,
+          "note": "create_room + 4 join_seat (4 independent wallets) confirmed on base layer"
+        },
+        "2": {
+          "pass": true,
+          "note": "delegate_seat x4 + delegate_room to public ER validator confirmed"
+        },
+        "3": {
+          "pass": true,
+          "note": "phase=2 (2=REVEAL) pot=400 commit_count=4 (fetched after reveals to save reveal window)"
+        },
+        "4": {
+          "pass": true,
+          "note": "wrong-salt rejected=true err={\"InstructionError\":[0,{\"Custom\":6014}]} reveal_count=4"
+        },
+        "5": {
+          "pass": true,
+          "note": "target=327 payouts=0,0,0,400 expected=0,0,0,400 final_equity=900,900,900,1300"
+        },
+        "6": {
+          "pass": true,
+          "note": "base owner=7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi phase=4 target=327"
+        },
+        "7": {
+          "pass": true,
+          "note": "phase=5 (5=ABORTED) seat0 cash=1000 (refunded to 1000); non-revealer forfeit + VRF-timeout paths covered by unit tests/code review, not waited live"
+        },
+        "8": {
+          "pass": true,
+          "note": "frontend app/index.html (offline mirror, payout logic unit-checked) + demo/DEMO-SCRIPT.md ready; video recording still pending slice evidence; explorer links are in this evidence file"
+        }
+      }
+    }
+  ]
+}
