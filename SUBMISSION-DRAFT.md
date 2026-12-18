@@ -54,6 +54,6 @@ evidence/slice-evidence-room1797621784-item8.json。
 - 姓名/邮箱/居住国/角色：以 profile 实页为准（卡用户 Telegram 确认）
 - 收款钱包：Solana 默认收款地址（只收不签，提交时从记忆文件取，不在此复述）
 - 分类 ≤3：Game / VRF / Ephemeral Rollup（以表单选项为准）
-- GitHub：待推仓后填；网站/Pitch&Demo：前端+60秒视频后填
+- GitHub：https://github.com/ZhangHaozhi001/vault-reveal （公开仓，main=f337953，2026-12-19 推仓回读核实）；网站/Pitch&Demo：前端+60秒视频后填
 - 链上地址：Program ID 如上；Explorer 链接已补（item1-8 证据齐）
 - X 账号：@0xMogul；队友 Telegram：按组队口径填
