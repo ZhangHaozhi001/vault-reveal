@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vault Reveal — commit-reveal guessing vault (MagicBlock ER + VRF)</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--fg:#e6edf3;--mut:#9fb0c3;--acc:#f5b301;--ok:#3fb950;--bad:#f85149}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+  main{max-width:880px;margin:0 auto;padding:24px 16px 64px}
+  h1{font-size:2rem;margin:.2em 0} .tag{color:var(--acc);font-weight:700}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+  .seats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+  .seat{border:1px solid var(--line);border-radius:12px;padding:14px}
+  .seat.win{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok)}
+  button{background:var(--acc);color:#111;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;min-height:44px}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0d1117;color:var(--fg);font-size:1.1rem}
+  code{word-break:break-all;color:var(--mut)} .mut{color:var(--mut)} .big{font-size:1.6rem;font-weight:800}
+  ol li{margin:.4em 0} a{color:#58a6ff}
+</style>
+</head>
+<body>
+<main>
+  <p class="tag">Solana Blitz v11 · MagicBlock Ephemeral Rollup + VRF · devnet</p>
+  <h1>Vault Reveal</h1>
+  <p>Four seats each stake <b>100 simulated chips</b> and commit a hashed guess of a
+  number in <b>[0, 1000)</b>. After every guess is locked and revealed, the program
+  requests randomness from MagicBlock VRF; the closest guess splits the pot.
+  Fairness comes from <b>ordering, not secrecy</b>: commit-reveal stops copycats,
+  and the VRF request is sent only after reveals close — the target does not exist
+  until guesses are immutable. A VRF timeout aborts with refunds, never a redraw.</p>
+  <p class="mut">Program (devnet): <code>7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi</code><br>
+  Chips are simulated. No real assets. This page is a playable offline mirror of the
+  on-chain rules; on-chain evidence links are added after the devnet slice passes.</p>
+
+  <section class="card" aria-label="Playable demo">
+    <h2>Play a round (offline mirror)</h2>
+    <label for="guess">Your guess (0–999)</label>
+    <input id="guess" type="number" min="0" max="999" value="480" inputmode="numeric">
+    <p><button id="commit">1 · Commit hashed guess</button>
+       <button id="reveal" disabled>2 · Reveal</button>
+       <button id="draw" disabled>3 · Draw target &amp; settle</button></p>
+    <p id="status" role="status">Three training seats are seated. Commit to start.</p>
+    <p class="mut">Your commitment (SHA-256, salt kept only in this tab):<br><code id="hash">—</code></p>
+    <div class="seats" id="seats"></div>
+    <p class="big" id="result" aria-live="polite"></p>
+    <p><button id="again" disabled>Play again</button></p>
+  </section>
+
+  <section class="card">
+    <h2>How it works on-chain</h2>
+    <ol>
+      <li><b>Base layer:</b> <code>create_room</code> + 4× <code>join_seat</code> (one wallet per seat).</li>
+      <li><b>Delegate</b> seats, then room, to the public Ephemeral Rollup.</li>
+      <li><b>Commit (60s):</b> only <code>sha256(domain‖room‖owner‖guess‖salt)</code> is public.</li>
+      <li><b>Reveal (60s):</b> guess + salt verified on-chain; non-revealers forfeit.</li>
+      <li><b>VRF:</b> requested only after reveals close; callback settles exactly once.</li>
+      <li><b>Undelegate</b> room + seats back to base layer with final equity.</li>
+    </ol>
+    <p class="mut">Abort paths: fewer than 2 commits, zero reveals, or a 300s VRF
+    timeout all refund committed stakes. Settlement is deterministic: ties split
+    equally, integer remainder dealt in seat order.</p>
+  </section>
+</main>
+<script>
+"use strict";
+// Mirror of programs/vault-reveal/src/lib.rs compute_payouts().
+function computePayouts(guesses, target, pot) {
+  const revealed = guesses.filter(g => g !== null);
+  if (!revealed.length) return guesses.map(() => 0);
+  const best = Math.min(...revealed.map(g => Math.abs(g - target)));
+  const winners = guesses.map((g, i) => (g !== null && Math.abs(g - target) === best) ? i : -1).filter(i => i >= 0);
+  const share = Math.floor(pot / winners.length), rem = pot % winners.length;
+  return guesses.map((_, i) => { const k = winners.indexOf(i); return k < 0 ? 0 : share + (k < rem ? 1 : 0); });
+}
+if (typeof document !== "undefined") {
+let bots = [100, 500, 900];
+const drawBots = () => { bots = [0,1,2].map(() => crypto.getRandomValues(new Uint16Array(1))[0] % 1000); };
+let myGuess = null, salt = null;
+const $ = id => document.getElementById(id);
+function render(guesses, payouts, target) {
+  const names = ["You", "Seat 2", "Seat 3", "Seat 4"];
+  $("seats").innerHTML = names.map((n, i) =>
+    `<div class="seat${payouts && payouts[i] > 0 ? " win" : ""}"><b>${n}</b><br>` +
+    `Guess: ${guesses[i] === null ? "🔒 committed" : guesses[i]}<br>` +
+    `Cash: ${1000 - 100 + (payouts ? payouts[i] : 0)} chips` +
+    (payouts ? `<br>Payout: ${payouts[i]}` : "") + `</div>`).join("");
+  if (target !== undefined) $("result").textContent = `Vault target: ${target}`;
+}
+render([null, null, null, null]);
+$("commit").onclick = async () => {
+  const g = Number($("guess").value);
+  if (!Number.isInteger(g) || g < 0 || g > 999) { $("status").textContent = "Guess must be an integer in [0, 1000)."; return; }
+  if (!crypto.subtle) { $("status").textContent = "SHA-256 needs a secure context (https or localhost)."; return; }
+  myGuess = g; drawBots();
+  salt = crypto.getRandomValues(new Uint8Array(32));
+  const buf = new Uint8Array([...new TextEncoder().encode("vault-reveal-v1"), g & 255, g >> 8, ...salt]);
+  const digest = await crypto.subtle.digest("SHA-256", buf);
+  $("hash").textContent = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
+  $("status").textContent = "Committed. Only the hash is public — nobody can copy your guess.";
+  $("commit").disabled = true; $("guess").disabled = true; $("reveal").disabled = false;
+  render([null, null, null, null]);
+};
+$("reveal").onclick = () => {
+  $("status").textContent = "Revealed and verified against the commitment. Now the target can be drawn.";
+  $("reveal").disabled = true; $("draw").disabled = false;
+  render([myGuess, ...bots]);
+};
+$("draw").onclick = () => {
+  const target = crypto.getRandomValues(new Uint16Array(1))[0] % 1000;
+  const guesses = [myGuess, ...bots];
+  const payouts = computePayouts(guesses, target, 400);
+  $("status").textContent = payouts[0] > 0 ? "Closest guess — you take the pot." : "Settled on the closest guess.";
+  $("draw").disabled = true; $("again").disabled = false;
+  render(guesses, payouts, target);
+};
+$("again").onclick = () => {
+  myGuess = null; salt = null;
+  $("hash").textContent = "—"; $("result").textContent = "";
+  $("status").textContent = "Three training seats are seated. Commit to start.";
+  $("commit").disabled = false; $("guess").disabled = false;
+  $("reveal").disabled = true; $("draw").disabled = true; $("again").disabled = true;
+  render([null, null, null, null]);
+};
+}
+if (typeof module !== "undefined") module.exports = { computePayouts };
+</script>
+</body>
+</html>

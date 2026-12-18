@@ -1,0 +1,258 @@
+{
+  "roomId": 1797487322,
+  "verdict": {
+    "1": {
+      "pass": true,
+      "note": "create_room + 4 join_seat (4 independent wallets) confirmed on base layer"
+    },
+    "2": {
+      "pass": true,
+      "note": "delegate_seat x4 + delegate_room to public ER validator confirmed"
+    },
+    "3": {
+      "pass": true,
+      "note": "phase=2 (2=REVEAL) pot=400 commit_count=4 (fetched after reveals to save reveal window)"
+    },
+    "4": {
+      "pass": true,
+      "note": "wrong-salt rejected=true err={\"InstructionError\":[0,{\"Custom\":6015}]} reveal_count=4"
+    },
+    "5": {
+      "pass": true,
+      "note": "target=329 payouts=0,0,0,400 expected=0,0,0,400 final_equity=900,900,900,1300"
+    },
+    "6": {
+      "pass": true,
+      "note": "base owner=7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi phase=4 target=329"
+    }
+  },
+  "evidence": [
+    {
+      "ts": "2026-12-17T06:02:02.294Z",
+      "step": "start",
+      "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+      "roomId": 1797487322,
+      "seats": [
+        "2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp",
+        "Cd5nynA5f6Q4iffnsdBbXDFK6sK8yyB5uXqpN8hpshk7",
+        "4AZYvRKaaXwQHpKmmmRBdjtDw3C56CiKxuZYivjs4xwp",
+        "2MJaJNHNWBj1UqFN56jjE9g3nqRsuDsv13GsoyMiHZbu"
+      ]
+    },
+    {
+      "ts": "2026-12-17T06:02:09.460Z",
+      "step": "fund-seats",
+      "sig": "4josFmNE3o5cXUKK7ESXoZAMHaXN4JK9xrFmQidZHDZweUEhHiGHHg5ws5qKqUqrwRfiv5H9so54dnNMJVLHciia",
+      "explorer": "https://explorer.solana.com/tx/4josFmNE3o5cXUKK7ESXoZAMHaXN4JK9xrFmQidZHDZweUEhHiGHHg5ws5qKqUqrwRfiv5H9so54dnNMJVLHciia?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:02:27.709Z",
+      "step": "room1797487322:create",
+      "sig": "5s7vptki8QCZ3QKvHJf7jAhVVr6PprjYT4MaK9gxmWzkA5DFFLMJCt4eTxdCTop1fGvjoBDxF3PxtEXGtBa2pnCv",
+      "explorer": "https://explorer.solana.com/tx/5s7vptki8QCZ3QKvHJf7jAhVVr6PprjYT4MaK9gxmWzkA5DFFLMJCt4eTxdCTop1fGvjoBDxF3PxtEXGtBa2pnCv?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:02:47.213Z",
+      "step": "room1797487322:join-0",
+      "sig": "5qjoUmeY9PnSDCRorFoGBMEmsWXSaQgKardcKRLZYgVPRRREFTyJnELuU7yd91zsej1sMFZUZHXtwdT4kYwsxQr2",
+      "explorer": "https://explorer.solana.com/tx/5qjoUmeY9PnSDCRorFoGBMEmsWXSaQgKardcKRLZYgVPRRREFTyJnELuU7yd91zsej1sMFZUZHXtwdT4kYwsxQr2?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:03:02.033Z",
+      "step": "room1797487322:join-1",
+      "sig": "4AAo879mij4LwFqrnaUpUrpvp3ejSuwkJBLkQcCs6GyLgLs21uk6jwzsG9Lmoi17o1cpXuk5vaG97urhHeU7sCAd",
+      "explorer": "https://explorer.solana.com/tx/4AAo879mij4LwFqrnaUpUrpvp3ejSuwkJBLkQcCs6GyLgLs21uk6jwzsG9Lmoi17o1cpXuk5vaG97urhHeU7sCAd?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:03:18.003Z",
+      "step": "room1797487322:join-2",
+      "sig": "5fXyfttEgvTrUf5bGx7Fknf9nNcmebEec275yuLTqkg6pEbJztn6N5F5ZmAHK538v8vqFKdxXKnThXV1rMZWxAkR",
+      "explorer": "https://explorer.solana.com/tx/5fXyfttEgvTrUf5bGx7Fknf9nNcmebEec275yuLTqkg6pEbJztn6N5F5ZmAHK538v8vqFKdxXKnThXV1rMZWxAkR?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:03:31.149Z",
+      "step": "room1797487322:join-3",
+      "sig": "3zNJfHMfWuqxP2P65C8ehDkuwLSqtQrHd17fGMSsxDgCqBgjJeHbAaBjRTs9dP9eNQPhoXuRfTZvV4DrWyys6Ccd",
+      "explorer": "https://explorer.solana.com/tx/3zNJfHMfWuqxP2P65C8ehDkuwLSqtQrHd17fGMSsxDgCqBgjJeHbAaBjRTs9dP9eNQPhoXuRfTZvV4DrWyys6Ccd?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:03:38.828Z",
+      "step": "item-1",
+      "pass": true,
+      "note": "create_room + 4 join_seat (4 independent wallets) confirmed on base layer"
+    },
+    {
+      "ts": "2026-12-17T06:03:44.357Z",
+      "step": "room1797487322:delegate-seat-0",
+      "sig": "3m2dNXpjNaQ7xqh5RTw1QYjsNHEq5gyVxmwkKpH7mbXHuxUaqbKLKzxAibk4NthXMwVmymMhcUH7Kt1pe8F5FScb",
+      "explorer": "https://explorer.solana.com/tx/3m2dNXpjNaQ7xqh5RTw1QYjsNHEq5gyVxmwkKpH7mbXHuxUaqbKLKzxAibk4NthXMwVmymMhcUH7Kt1pe8F5FScb?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:03:59.947Z",
+      "step": "room1797487322:delegate-seat-1",
+      "sig": "3ZUPuG4Db9ZmbmqXmQb5ZUcJPAR1mugrKHDXaAMdc771eNcJdqK8PVkVpbzaaESShaaHFeu2pex28EEYJKW6qMwG",
+      "explorer": "https://explorer.solana.com/tx/3ZUPuG4Db9ZmbmqXmQb5ZUcJPAR1mugrKHDXaAMdc771eNcJdqK8PVkVpbzaaESShaaHFeu2pex28EEYJKW6qMwG?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:04:19.391Z",
+      "step": "room1797487322:delegate-seat-2",
+      "sig": "3LMmMGGME1QRKotV54rmgT2tR2zp6sBVWx9idoiNca2EBitkKxQEexLg5j6yGELcdL9Gr7DJEDyEJL4PgMsuNtCS",
+      "explorer": "https://explorer.solana.com/tx/3LMmMGGME1QRKotV54rmgT2tR2zp6sBVWx9idoiNca2EBitkKxQEexLg5j6yGELcdL9Gr7DJEDyEJL4PgMsuNtCS?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:04:38.853Z",
+      "step": "room1797487322:delegate-seat-3",
+      "sig": "2Z3CUyYJxhgNixPkNNLXwxSjNFhJ9kSE9DvBhqTUbAApJPC8k6PT1GtYojWkkpNVmxaqTF21e27YpBBBP9ktZ9XC",
+      "explorer": "https://explorer.solana.com/tx/2Z3CUyYJxhgNixPkNNLXwxSjNFhJ9kSE9DvBhqTUbAApJPC8k6PT1GtYojWkkpNVmxaqTF21e27YpBBBP9ktZ9XC?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:04:56.641Z",
+      "step": "room1797487322:delegate-room",
+      "sig": "5uw2BMXJ5gLruEgvqFVgMK3hxa73Xv5uZ9aeXT46xRCS2vtx6F3MFmGBxNruYu7L3AnMKRdkN4c5tod8neopg1j4",
+      "explorer": "https://explorer.solana.com/tx/5uw2BMXJ5gLruEgvqFVgMK3hxa73Xv5uZ9aeXT46xRCS2vtx6F3MFmGBxNruYu7L3AnMKRdkN4c5tod8neopg1j4?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:05:06.031Z",
+      "step": "item-2",
+      "pass": true,
+      "note": "delegate_seat x4 + delegate_room to public ER validator confirmed"
+    },
+    {
+      "ts": "2026-12-17T06:05:23.700Z",
+      "step": "room1797487322:start-commit",
+      "sig": "2xD7Zyca5T2Z7DANLRThZtAXjsrps3its49Lkf9fL4iVZaoPXACaSc8R42zU8va9q2VY8utZzgRkLrKKCzCQnHfP",
+      "explorer": "https://explorer.solana.com/tx/2xD7Zyca5T2Z7DANLRThZtAXjsrps3its49Lkf9fL4iVZaoPXACaSc8R42zU8va9q2VY8utZzgRkLrKKCzCQnHfP?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:05:45.024Z",
+      "step": "room1797487322:commit-0",
+      "sig": "4d81k1QeqLqY7KDsvLbd3UWbZ5D9UiL63gkQhATSt5WZxVnKCqYuTgSPP7R5ihnCnnHBtJJ3nXo6pDMpMKTK1yFb",
+      "explorer": "https://explorer.solana.com/tx/4d81k1QeqLqY7KDsvLbd3UWbZ5D9UiL63gkQhATSt5WZxVnKCqYuTgSPP7R5ihnCnnHBtJJ3nXo6pDMpMKTK1yFb?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:05:45.026Z",
+      "step": "room1797487322:commit-1",
+      "sig": "3qoFgR4kmLdXdvzDWue9QMBqhoCdeMhLT8c1AqcqSjfJHYP9q2iTFUk49f3J8doH25dU7qrmfTdJQAyqx8GutByU",
+      "explorer": "https://explorer.solana.com/tx/3qoFgR4kmLdXdvzDWue9QMBqhoCdeMhLT8c1AqcqSjfJHYP9q2iTFUk49f3J8doH25dU7qrmfTdJQAyqx8GutByU?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:05:45.033Z",
+      "step": "room1797487322:commit-2",
+      "sig": "5zP1TNLHetbXVwBjwmYcXpxXFnUJn3WnyU6QF5AnZNX23GeQdLozjmd3ZcenwGvRbB88KXPe9vyk6sSPKpPU3Ufg",
+      "explorer": "https://explorer.solana.com/tx/5zP1TNLHetbXVwBjwmYcXpxXFnUJn3WnyU6QF5AnZNX23GeQdLozjmd3ZcenwGvRbB88KXPe9vyk6sSPKpPU3Ufg?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:05:45.448Z",
+      "step": "room1797487322:commit-3",
+      "sig": "4Tx6Fih5zoRjCmYmz2eA4n6ddDJEdnFTu2zkk1W1azHuvexPDW5dbx67PGdWP1mSLgxShjB1BC7C5bqCZb6v6yo7",
+      "explorer": "https://explorer.solana.com/tx/4Tx6Fih5zoRjCmYmz2eA4n6ddDJEdnFTu2zkk1W1azHuvexPDW5dbx67PGdWP1mSLgxShjB1BC7C5bqCZb6v6yo7?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:06:04.128Z",
+      "step": "reveal-1",
+      "sig": "43UqK9X3Nn1nrgj6J2aYefrbi9ttzjLc1NfPXwGBHHr6UjVeqKTMr82UoigbKuS6tNLN8bkv3U1uxDNNcW8m8a2o",
+      "explorer": "https://explorer.solana.com/tx/43UqK9X3Nn1nrgj6J2aYefrbi9ttzjLc1NfPXwGBHHr6UjVeqKTMr82UoigbKuS6tNLN8bkv3U1uxDNNcW8m8a2o?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:06:04.555Z",
+      "step": "reveal-wrong-salt",
+      "sig": "JCt99MTRRV1ooPHNzLmgrfGZ39fdt28DmzzWDiNQF3rpsKW8NmDGtewn5nnh3khxQe9jZyV4QP8GstGCoWJg84W",
+      "explorer": "https://explorer.solana.com/tx/JCt99MTRRV1ooPHNzLmgrfGZ39fdt28DmzzWDiNQF3rpsKW8NmDGtewn5nnh3khxQe9jZyV4QP8GstGCoWJg84W?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:06:04.586Z",
+      "step": "reveal-0",
+      "sig": "4b5s4S8ryD1eVGysgxoZaKfJXARtVCQ2itDCgJ6e1hL5MVdyCpQ4xtNu4o9ASEoY3wfR29wqhfDBTYsQ7G9Xe7bK",
+      "explorer": "https://explorer.solana.com/tx/4b5s4S8ryD1eVGysgxoZaKfJXARtVCQ2itDCgJ6e1hL5MVdyCpQ4xtNu4o9ASEoY3wfR29wqhfDBTYsQ7G9Xe7bK?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:06:05.395Z",
+      "step": "reveal-2",
+      "sig": "2iWxh1FLHBy2DvzyEXd6LfQQjjxV1puY7UFg84eWy9aGrnor7uY9ki3PkSpNcpFA1ivhPKaK8nGVYXVnMsNFpCou",
+      "explorer": "https://explorer.solana.com/tx/2iWxh1FLHBy2DvzyEXd6LfQQjjxV1puY7UFg84eWy9aGrnor7uY9ki3PkSpNcpFA1ivhPKaK8nGVYXVnMsNFpCou?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:06:09.833Z",
+      "step": "reveal-3",
+      "sig": "4cMfpyXKq1pdW7EvkUmjr3QMraFQnMqHKJQEz2priHrpMaLPEcvuBAn9YtVtxPtjKB9vqtRf7VaFwdpK3Mwct76m",
+      "explorer": "https://explorer.solana.com/tx/4cMfpyXKq1pdW7EvkUmjr3QMraFQnMqHKJQEz2priHrpMaLPEcvuBAn9YtVtxPtjKB9vqtRf7VaFwdpK3Mwct76m?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:17:41.287Z",
+      "step": "reveal-wrong-salt:rejected",
+      "sig": "JCt99MTRRV1ooPHNzLmgrfGZ39fdt28DmzzWDiNQF3rpsKW8NmDGtewn5nnh3khxQe9jZyV4QP8GstGCoWJg84W",
+      "err": "{\"InstructionError\":[0,{\"Custom\":6015}]}"
+    },
+    {
+      "ts": "2026-12-17T06:19:21.427Z",
+      "step": "roomState:fetch-retry",
+      "attempt": 0,
+      "error": "Expected the value to satisfy a union of `type | type`, but received: [object Object]"
+    },
+    {
+      "ts": "2026-12-17T06:20:53.765Z",
+      "step": "item-3",
+      "pass": true,
+      "note": "phase=2 (2=REVEAL) pot=400 commit_count=4 (fetched after reveals to save reveal window)"
+    },
+    {
+      "ts": "2026-12-17T06:20:53.789Z",
+      "step": "item-4",
+      "pass": true,
+      "note": "wrong-salt rejected=true err={\"InstructionError\":[0,{\"Custom\":6015}]} reveal_count=4"
+    },
+    {
+      "ts": "2026-12-17T06:21:55.233Z",
+      "step": "er-airdrop-payer:failed",
+      "error": "airdrop to 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp failed: invalid request: free airdrop faucet is disabled"
+    },
+    {
+      "ts": "2026-12-17T06:22:12.722Z",
+      "step": "request-vrf",
+      "sig": "5VjVzFXF7HAc31q67KcCPNVPnEnrW8iYwBzLLJeVq6QkALG9CJSCWosDksT7TPX6nmoDNkYRiM2Vd4LMNuvVrhiT",
+      "explorer": "https://explorer.solana.com/tx/5VjVzFXF7HAc31q67KcCPNVPnEnrW8iYwBzLLJeVq6QkALG9CJSCWosDksT7TPX6nmoDNkYRiM2Vd4LMNuvVrhiT?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:22:38.887Z",
+      "step": "poll-settle-0",
+      "phase": 4,
+      "target": 329
+    },
+    {
+      "ts": "2026-12-17T06:22:57.602Z",
+      "step": "item-5",
+      "pass": true,
+      "note": "target=329 payouts=0,0,0,400 expected=0,0,0,400 final_equity=900,900,900,1300"
+    },
+    {
+      "ts": "2026-12-17T06:23:09.856Z",
+      "step": "undelegate-all",
+      "sig": "8XySqAwJdticZfdXBG8nHL8tStKcoLhbnVZkvHxBuUQmwbZWKU2oPAG1i7QkeJ7HjHDbAsSBs9nUfRBfsASgbGR",
+      "explorer": "https://explorer.solana.com/tx/8XySqAwJdticZfdXBG8nHL8tStKcoLhbnVZkvHxBuUQmwbZWKU2oPAG1i7QkeJ7HjHDbAsSBs9nUfRBfsASgbGR?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:23:55.043Z",
+      "step": "item-6",
+      "pass": true,
+      "note": "base owner=7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi phase=4 target=329"
+    },
+    {
+      "ts": "2026-12-17T06:24:05.476Z",
+      "step": "room1797487323:create",
+      "sig": "2Rh6YVz66SW4xmLebsYLF7LAzpDCFfs93RZX6v1fA5TVt4hSACK17gMWKegrGNFtCsq8AnjrP2ntB8uxQ9wnLNTm",
+      "explorer": "https://explorer.solana.com/tx/2Rh6YVz66SW4xmLebsYLF7LAzpDCFfs93RZX6v1fA5TVt4hSACK17gMWKegrGNFtCsq8AnjrP2ntB8uxQ9wnLNTm?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:24:27.217Z",
+      "step": "room1797487323:join-0",
+      "sig": "KsAiikH3cg5mcndcv68Gp8y7mztdREgufLtT94i14j7sub1KPTTHNFf6zkQj2cfrDGZBXTUtS23EMSBE4HPuNBL",
+      "explorer": "https://explorer.solana.com/tx/KsAiikH3cg5mcndcv68Gp8y7mztdREgufLtT94i14j7sub1KPTTHNFf6zkQj2cfrDGZBXTUtS23EMSBE4HPuNBL?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-17T06:25:30.525Z",
+      "step": "room1797487323:join-0:retry",
+      "attempt": 0,
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"dependencies":{"@coral-xyz/anchor":"^0.32.1","@magicblock-labs/ephemeral-rollups-sdk":"0.14.3","@solana/web3.js":"^1.98.0"},"name":"vault-reveal-client","private":true,"scripts":{"deploy":"node deploy.js","deploy:dry":"node deploy.js --dry-run","idl":"python3 gen-idl.py --check","slice":"node slice.js"},"type":"commonjs"}

@@ -1,0 +1,7 @@
+target/
+.anchor/
+*.so
+evidence/seats.json
+evidence/deploy-buffer.json
+client/node_modules/
+__pycache__/

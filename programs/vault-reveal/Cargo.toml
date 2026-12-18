@@ -1,0 +1,33 @@
+[package]
+name = "vault-reveal"
+version = "0.1.0"
+description = "Vault Reveal - commit-reveal guessing vault on MagicBlock public ER + VRF (Solana Blitz v11 fallback, case 3')"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "vault_reveal"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+custom-heap = []
+custom-panic = []
+anchor-debug = []
+
+[dependencies]
+anchor-lang = { version = "1.0.2", features = ["init-if-needed"] }
+# Public ER + VRF only. Deliberately NO "access-control" feature: this
+# fallback makes no privacy claim and must not share Private ER's
+# failure points (PREP P1-6 branch A).
+ephemeral-rollups-sdk = { version = "0.16.2", features = [
+    "anchor",
+    "vrf",
+] }
+# sha2 feature only affects host builds (unit tests); on-chain it uses
+# the sol_sha256 syscall.
+solana-sha256-hasher = { version = "3.1.0", features = ["sha2"] }

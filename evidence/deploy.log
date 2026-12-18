@@ -1,0 +1,355 @@
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": false,
+  "stateExists": false
+}
+generated buffer keypair 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+balance retry 0 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 1 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 2 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 3 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 4 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 5 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 6 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 7 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 8 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 9 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+FATAL balance exhausted retries
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": true,
+  "stateExists": true
+}
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+balance retry 0 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+balance retry 1 failed to get balance of account 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp: StructError: Expected the value to satisfy a union of `type | type`, but received
+payer balance 12.204587605 SOL, peak need 5.35211408
+create-buffer sig 4yKk53ZXGK6rscnNKDsLWuddBLnMQAvGd9ww1hCGhRTf7vjyssP7JqeB3Nn9oaoArfRDMV4DDQxUMsSeYvTaKzPk
+--- resume 2026-12-16T12:58:41Z buffer verified on-chain, confirm poll was stuck ---
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": true,
+  "stateExists": true
+}
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+payer balance 9.554119125 SOL, peak need 5.35211408
+getBuffer retry 0 failed to get info about account 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM: StructError: Expected the value to satisfy a union of `type | type`, but received
+getBuffer retry 1 failed to get info about account 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM: StructError: Expected the value to satisfy a union of `type | type`, but received
+getBuffer retry 2 failed to get info about account 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM: StructError: Expected the value to satisfy a union of `type | type`, but received
+buffer already exists and matches; resuming writes
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+pre-verify progress 0/423
+round 0: sent 20/20 (written 0/423)
+round 0: written total 20/423
+round 1: sent 20/20 (written 20/423)
+round 1: written total 40/423
+round 2: sent 20/20 (written 40/423)
+round 2: written total 60/423
+round 3: sent 20/20 (written 60/423)
+round 3: written total 80/423
+round 4: sent 20/20 (written 80/423)
+verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+round 4: written total 80/423
+write:blockhash retry 0 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 1 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 2 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 3 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 4 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 5 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 6 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+round 5: batch send failed: Expected ',' or ']' after array element in JSON at position 376 (line 1 column 377)
+--- resume 2026-12-16T13:34:51Z cron 21:29 ---
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": true,
+  "stateExists": true
+}
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+payer balance 9.553619125 SOL, peak need 2.7016556
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+pre-verify progress 100/423
+round 0: sent 20/20 (written 100/423)
+round 0: written total 120/423
+round 1: sent 20/20 (written 120/423)
+round 1: written total 140/423
+round 2: sent 20/20 (written 140/423)
+verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+round 2: written total 140/423
+write:blockhash retry 0 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 1 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 2 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 3 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 4 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 5 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 6 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 7 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 8 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 9 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+FATAL write:blockhash exhausted retries
+=== deploy attempt 2026-12-16 23:35 CST cron round120 ===
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": true,
+  "stateExists": true
+}
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+getProgram retry 0 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 1 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": true,
+  "stateExists": true
+}
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+payer balance 9.553319125 SOL, peak need 2.7016556
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+pre-verify progress 160/423
+round 0: sent 20/20 (written 160/423)
+round 0: written total 180/423
+round 1: sent 20/20 (written 180/423)
+round 1: written total 200/423
+round 2: batch send failed: batch non-array {"jsonrpc":"2.0","error":{"code":-32000,"message":"relay empty"},"id":null}
+round 2: written total 200/423
+write:blockhash retry 0 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+round 3: batch send failed: batch non-array {"jsonrpc":"2.0","error":{"code":-32000,"message":"relay empty"},"id":null}
+verify slice failed: getAccountInfo: {"code":-32000,"message":"relay empty"}
+round 3: written total 200/423
+write:blockhash retry 0 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+write:blockhash retry 1 failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]
+round 4: sent 20/20 (written 200/423)
+round 4: written total 200/423
+round 5: sent 20/20 (written 200/423)
+round 5: written total 220/423
+round 6: sent 20/20 (written 220/423)
+round 6: written total 240/423
+round 7: sent 20/20 (written 240/423)
+round 7: written total 260/423
+round 8: sent 20/20 (written 260/423)
+round 8: written total 260/423
+round 9: sent 20/20 (written 260/423)
+round 9: written total 280/423
+round 10: sent 20/20 (written 280/423)
+round 10: written total 300/423
+round 11: sent 20/20 (written 300/423)
+round 11: written total 320/423
+round 12: sent 20/20 (written 320/423)
+round 12: written total 340/423
+round 13: batch send failed: batch non-array {"jsonrpc":"2.0","error":{"code":-32000,"message":"relay empty"},"id":null}
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": true,
+  "stateExists": true
+}
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+getProgram retry 0 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 1 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 2 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 3 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 4 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 5 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+payer balance 9.552419125 SOL, peak need 2.7016556
+pre-verify progress 340/423
+pre-verify progress 340/423
+pre-verify progress 340/423
+pre-verify progress 340/423
+pre-verify progress 340/423
+round 0: sent 20/20 (written 340/423)
+round 0: written total 360/423
+round 1: sent 20/20 (written 360/423)
+round 1: written total 380/423
+round 2: sent 20/20 (written 380/423)
+round 2: written total 400/423
+round 3: sent 20/20 (written 400/423)
+round 3: written total 420/423
+round 4: sent 3/3 (written 420/423)
+round 4: written total 423/423
+all chunks written and byte-verified
+deploy sig 5wPJjXSFvF1fUoWQoq8w3Dfid1hvqd1D1JvjLsU9W5PT7G6g9teLg8rKmzZaxnSqZ9yRYdzRUZf7YuQfBvppZddz
+verify-executable retry 0 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+verify-executable retry 1 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+{
+  "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+  "soBytes": 380648,
+  "sha256": "fd0fc91416ed02a6a5006e759ede268a30bcebe18e77404a094120bf02ea299d",
+  "eFlags": 3,
+  "chunks": 423,
+  "chunkBytes": 900,
+  "batch": 20,
+  "batches": 22,
+  "bufferRentSol": 2.65045848,
+  "programdataRentSol": 2.65051416,
+  "programRentSol": 0.00114144,
+  "feeBudgetSol": 0.05,
+  "peakSol": 5.35211408,
+  "note": "peak = buffer rent (reclaimed at deploy) + programdata rent (locked) + fees; payer must hold peak BEFORE creating the buffer",
+  "rpc": "http://127.0.0.1:8899",
+  "bufferKeypairExists": true,
+  "stateExists": true
+}
+payer 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp buffer 7VK4wa7WmdptfAv8K9pGMggSk7xv9nUmSXKa6bQ1TEjM
+getProgram retry 0 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 1 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 2 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 3 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 4 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 5 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 6 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received
+getProgram retry 7 failed to get info about account 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi: StructError: Expected the value to satisfy a union of `type | type`, but received

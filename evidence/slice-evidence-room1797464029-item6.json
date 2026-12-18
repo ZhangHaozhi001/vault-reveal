@@ -1,0 +1,144 @@
+{
+  "roomId": 1797464029,
+  "verdict": {
+    "1": {
+      "pass": true,
+      "note": "resumed room 1797464029: commit_count=4 proves create_room + 4 join_seat landed (sigs in prior slice log)"
+    },
+    "2": {
+      "pass": true,
+      "note": "resumed room 1797464029: room+seat state readable on ER phase=2 proves delegate_seat x4 + delegate_room"
+    },
+    "3": {
+      "pass": true,
+      "note": "phase=2 (2=REVEAL) pot=400 commit_count=4"
+    },
+    "4": {
+      "pass": true,
+      "note": "wrong-salt rejected=true err={\"InstructionError\":[0,{\"Custom\":6014}]} reveal_count=4 guesses=100,500,900,480"
+    },
+    "5": {
+      "pass": true,
+      "note": "target=495 payouts=0,400,0,0 expected=0,400,0,0 final_equity=900,1300,900,900"
+    },
+    "6": {
+      "pass": true,
+      "note": "base owner=7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi phase=4 target=495"
+    }
+  },
+  "evidence": [
+    {
+      "ts": "2026-12-16T23:50:23.716Z",
+      "step": "start",
+      "program": "7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi",
+      "roomId": 1797464029,
+      "seats": [
+        "2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp",
+        "Cd5nynA5f6Q4iffnsdBbXDFK6sK8yyB5uXqpN8hpshk7",
+        "4AZYvRKaaXwQHpKmmmRBdjtDw3C56CiKxuZYivjs4xwp",
+        "2MJaJNHNWBj1UqFN56jjE9g3nqRsuDsv13GsoyMiHZbu"
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:50:23.767Z",
+      "step": "resume",
+      "roomId": 1797464029,
+      "room": "9QxqekmtM58Rb5sasjvLaqqfNXdx67zobexFjie4LNcD"
+    },
+    {
+      "ts": "2026-12-16T23:54:53.902Z",
+      "step": "resume-roomState:fetch-retry",
+      "attempt": 0,
+      "error": "Expected the value to satisfy a union of `type | type`, but received: [object Object]"
+    },
+    {
+      "ts": "2026-12-16T23:56:26.026Z",
+      "step": "item-1",
+      "pass": true,
+      "note": "resumed room 1797464029: commit_count=4 proves create_room + 4 join_seat landed (sigs in prior slice log)"
+    },
+    {
+      "ts": "2026-12-16T23:56:26.031Z",
+      "step": "item-2",
+      "pass": true,
+      "note": "resumed room 1797464029: room+seat state readable on ER phase=2 proves delegate_seat x4 + delegate_room"
+    },
+    {
+      "ts": "2026-12-16T23:56:26.033Z",
+      "step": "item-3",
+      "pass": true,
+      "note": "phase=2 (2=REVEAL) pot=400 commit_count=4"
+    },
+    {
+      "ts": "2026-12-16T23:56:26.033Z",
+      "step": "item-4",
+      "pass": true,
+      "note": "wrong-salt rejected=true err={\"InstructionError\":[0,{\"Custom\":6014}]} reveal_count=4 guesses=100,500,900,480"
+    },
+    {
+      "ts": "2026-12-16T23:56:28.833Z",
+      "step": "er-airdrop-payer:failed",
+      "error": "airdrop to 2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp failed: invalid request: free airdrop faucet is disabled"
+    },
+    {
+      "ts": "2026-12-16T23:56:34.268Z",
+      "step": "request-vrf",
+      "sig": "FKoLcjNmw1v5UjLwPhBotzhYj9pyXB5oHVvRjd6MXvw7FXVhgUJtWVVpxyiViBMfqHGAtfWeY7LnsCNxEb6eLUX",
+      "explorer": "https://explorer.solana.com/tx/FKoLcjNmw1v5UjLwPhBotzhYj9pyXB5oHVvRjd6MXvw7FXVhgUJtWVVpxyiViBMfqHGAtfWeY7LnsCNxEb6eLUX?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-16T23:57:02.662Z",
+      "step": "poll-settle-0",
+      "phase": 4,
+      "target": 495
+    },
+    {
+      "ts": "2026-12-16T23:57:16.404Z",
+      "step": "item-5",
+      "pass": true,
+      "note": "target=495 payouts=0,400,0,0 expected=0,400,0,0 final_equity=900,1300,900,900"
+    },
+    {
+      "ts": "2026-12-16T23:57:25.492Z",
+      "step": "undelegate-all",
+      "sig": "2S4FvyaprEZtd6Y7ySbziGGAhQxNKubafYGeZUp3d5HPRKJiKmvxfpWF1VmUUxzh1S1oYtsGHgdtRxjtWgc1HNwr",
+      "explorer": "https://explorer.solana.com/tx/2S4FvyaprEZtd6Y7ySbziGGAhQxNKubafYGeZUp3d5HPRKJiKmvxfpWF1VmUUxzh1S1oYtsGHgdtRxjtWgc1HNwr?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-16T23:58:04.730Z",
+      "step": "item-6",
+      "pass": true,
+      "note": "base owner=7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi phase=4 target=495"
+    },
+    {
+      "ts": "2026-12-16T23:58:13.038Z",
+      "step": "room1797464030:create",
+      "sig": "5YxGAk3HpchRB9pmath1Q9cqyvzcwfArMAUnDoYu53TPiUUD7vpAMAfiTkkCa6UjEiyosFrzJMpx72uLb6x5B27M",
+      "explorer": "https://explorer.solana.com/tx/5YxGAk3HpchRB9pmath1Q9cqyvzcwfArMAUnDoYu53TPiUUD7vpAMAfiTkkCa6UjEiyosFrzJMpx72uLb6x5B27M?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-16T23:58:28.109Z",
+      "step": "room1797464030:join-0",
+      "sig": "4ftL2VmSN5XDrbiGcZstuMxm16GjEotYmDPWsQp5zQw7hTMzPTyqeW9TNakNzkZEWqByerkCxStZiKVmC5xi8g5X",
+      "explorer": "https://explorer.solana.com/tx/4ftL2VmSN5XDrbiGcZstuMxm16GjEotYmDPWsQp5zQw7hTMzPTyqeW9TNakNzkZEWqByerkCxStZiKVmC5xi8g5X?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-16T23:58:44.785Z",
+      "step": "room1797464030:join-1",
+      "sig": "4uHGmHV2DKTt9w9SAoNgEJHzmgTrvWbwqHTtWqu2fAyeFz2gYRY1HogR8tFCBUrX4De1o5vc7vTdLDM1JnhENr2J",
+      "explorer": "https://explorer.solana.com/tx/4uHGmHV2DKTt9w9SAoNgEJHzmgTrvWbwqHTtWqu2fAyeFz2gYRY1HogR8tFCBUrX4De1o5vc7vTdLDM1JnhENr2J?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-16T23:59:00.396Z",
+      "step": "room1797464030:join-2",
+      "sig": "3njPAWUp63WuQaBDqLJqFGZC7UpTYam4Qu7wcyZtA6X2Q7vxHDUdmoMYdYoKCxbYNM9KmDFShYPGHTZLso9bSc7x",
+      "explorer": "https://explorer.solana.com/tx/3njPAWUp63WuQaBDqLJqFGZC7UpTYam4Qu7wcyZtA6X2Q7vxHDUdmoMYdYoKCxbYNM9KmDFShYPGHTZLso9bSc7x?cluster=devnet"
+    },
+    {
+      "ts": "2026-12-16T23:59:13.360Z",
+      "step": "room1797464030:join-3",
+      "sig": "3zHVh825aMoSaw6YS5tGuMUnQsazgiShH1uu29MJWMmjv6CXsFDXG5qu8RKNBuLzTEtshA7bsXofVueybun3i9FS",
+      "explorer": "https://explorer.solana.com/tx/3zHVh825aMoSaw6YS5tGuMUnQsazgiShH1uu29MJWMmjv6CXsFDXG5qu8RKNBuLzTEtshA7bsXofVueybun3i9FS?cluster=devnet"
+    }
+  ]
+}

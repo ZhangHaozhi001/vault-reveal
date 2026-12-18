@@ -1,0 +1,2 @@
+{"ts":"2026-12-17T00:03:14.338Z","step":"start","program":"7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi","roomId":1797465794,"seats":["2hzX7dBwvhdPXBGmYEua5RXLaPMTdjWDMVQAQQzqfCUp","Cd5nynA5f6Q4iffnsdBbXDFK6sK8yyB5uXqpN8hpshk7","4AZYvRKaaXwQHpKmmmRBdjtDw3C56CiKxuZYivjs4xwp","2MJaJNHNWBj1UqFN56jjE9g3nqRsuDsv13GsoyMiHZbu"]}
+{"ts":"2026-12-17T00:07:23.804Z","step":"fund-seats:retry","attempt":0,"error":"failed to get recent blockhash: StructError: Expected the value to satisfy a union of `type | type`, but received: [object Object]"}
