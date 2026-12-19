@@ -1,5 +1,78 @@
-# Vault Reveal 保底状态（2026-12-19 04:29 CST 更新）
+# Vault Reveal 保底状态（2026-12-19 23:59 CST 更新）
 
+
+- 最新（第263轮，2026-12-19 23:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 7.5s ok慢窗、program executable=true（slot 534834359）；本地 HEAD 89c3484；上层离线demo片在位（非链上录屏）；剩profile（卡Telegram确认）/demo定版，建议停守护转主会话收尾提交。
+- 最新（第262轮，2026-12-19 23:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 10.0s ok慢窗、program executable=true（slot 534826903）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+- 最新（第261轮，2026-12-19 22:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 15.1s ok慢窗、program executable=true（slot 534819283）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第260轮，2026-12-19 22:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.0s ok快窗、program executable=true（slot 534811688）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话趁快窗收尾提交。
+
+- 最新（第259轮，2026-12-19 21:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 8.8s ok慢窗、program executable=true（slot 534804283）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第258轮，2026-12-19 21:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 1.7s ok快窗、program executable=true（slot 534796665）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话趁快窗收尾提交。
+
+- 最新（第257轮，2026-12-19 20:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 1.8s ok快窗、program executable=true（slot 534789177）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话趁快窗收尾提交。
+
+- 最新（第256轮，2026-12-19 20:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 8.6s ok慢窗、program executable=true（slot 534781721）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第255轮，2026-12-19 19:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.1s ok快窗恢复、program executable=true（slot 534774149）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话趁快窗收尾提交。
+
+- 最新（第254轮，2026-12-19 19:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 59.2s返回408超时、但program executable=true（slot 534766928）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第253轮，2026-12-19 18:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 54.7s ok极慢窗、program executable=true（slot 534759597）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第252轮，2026-12-19 18:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 15.5s ok慢窗、program executable=true（slot 534751687）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第251轮，2026-12-19 17:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.2s ok快窗、program executable=true（slot 534744100）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第250轮，2026-12-19 17:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 4.7s ok、program executable=true（slot 534736635）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第249轮，2026-12-19 16:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 17.0s ok慢窗、program executable=true（slot 534729164）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第248轮，2026-12-19 16:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.8s ok快窗、program executable=true（slot 534721603）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第247轮，2026-12-19 15:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 5.0s ok、program executable=true（slot 534714208）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第246轮，2026-12-19 15:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 1.7s ok快窗、program executable=true（slot 534706569）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第245轮，2026-12-19 14:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 11.5s ok慢窗、program executable=true（slot 534699201）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第244轮，2026-12-19 14:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 17.1s ok慢窗、program executable=true（slot 534691733）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第243轮，2026-12-19 14:00 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 13.9s ok慢窗、program executable=true（slot 534684119）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第242轮，2026-12-19 13:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 8.8s ok慢窗、program executable=true（slot 534676717）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第241轮，2026-12-19 13:00 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 12.5s ok慢窗、program executable=true（slot 534669141）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第240轮，2026-12-19 12:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.8s ok快窗、program executable=true（slot 534661532）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第239轮，2026-12-19 11:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 6.2s ok慢窗、program executable=true（slot 534654091）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第238轮，2026-12-19 11:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 1.9s ok快窗、program executable=true（slot 534646489）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第237轮，2026-12-19 10:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 7.1s ok慢窗、program executable=true（slot 534639021）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第236轮，2026-12-19 10:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 1.7s ok快窗、program executable=true（slot 534631523）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第235轮，2026-12-19 09:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.2s ok回快窗、program executable=true（slot 534623977）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第234轮，2026-12-19 09:34 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 120s超时HTTP000转极慢窗，但program getAccountInfo 115.8s HTTP200、executable=true（slot 534617424）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第233轮，2026-12-19 08:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.6s ok快窗、program executable=true（slot 534609041）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第232轮，2026-12-19 08:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.2s ok快窗、program executable=true（slot 534601789）；本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第231轮，2026-12-19 07:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 10.7s ok慢窗、program executable=true（slot 534594155）；本地 HEAD 89c3484、纵切证据 evidence/slice-evidence-room1797621784-item8.json 在位；剩profile（卡Telegram确认）/demo视频（app/index.html+分镜在位、无视频文件），建议停守护转主会话收尾提交。
+
+- 最新（第230轮，2026-12-19 07:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 11.0s ok慢窗、program executable=true（slot 534586668）；GitHub/本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第229轮，2026-12-19 06:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.2s ok快窗、program executable=true（slot 534579039）；GitHub/本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第228轮，2026-12-19 06:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.8s ok快窗、program executable=true（slot 534571824）；GitHub/本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+
+- 最新（第227轮，2026-12-19 05:29 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 15.2s ok（转慢窗）、program executable=true（slot 534556549）；GitHub/本地 HEAD 89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
+- 最新（第226轮，2026-12-19 04:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 2.0s ok、program executable=true（slot 534548867）；GitHub main=89c3484；剩profile（卡Telegram确认）/demo视频，建议停守护转主会话收尾提交。
 - 最新（第225轮，2026-12-19 04:29 CST）：部署+纵切8/8后复核轮，未重跑 deploy/slice、未花币；直连 devnet getHealth 1.8s ok、program 7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi executable=true 源头回读（slot 534541309）；git ls-remote main=31dea93=本地 HEAD（草稿旧哈希 f337953 实为 master，已修正）；双中继未监听（已无需）；剩 profile（卡 Telegram 确认）/demo 视频（app/index.html+分镜在位、无视频文件），建议停守护、转主会话收尾提交。
 - 最新（第224轮，2026-12-19 04:0x CST）：GitHub 推仓完成——公开仓 ZhangHaozhi001/vault-reveal 新建、main 已推并回读核实（remote main=f337953=本地 HEAD，密钥扫描净、无 keypair 入仓）；SUBMISSION-DRAFT 已填 GitHub 链接。保底 deployed=true、纵切 8/8（room1797621784）；剩 profile（卡 Telegram 确认）/demo 视频，建议停守护、转主会话收尾提交。
 - 最新（第223轮，2026-12-19 03:44 CST）：与222轮重叠轮独立复核纵切8/8（room1797621784 verdict全pass、HEAD bb60730、无remote），未重跑未花币；出口转快窗（中继8899 2.6s/直连devnet 2.8s getHealth ok），gh登录有效但 vault-reveal 仓不存在、须新建仓推（留主会话趁快窗）；剩 profile/GitHub推仓/demo视频，建议停守护。
