@@ -78,7 +78,7 @@ function computePayouts(guesses, target, pot) {
 if (typeof document !== "undefined") {
 let bots = [100, 500, 900];
 const drawBots = () => { bots = [0,1,2].map(() => crypto.getRandomValues(new Uint16Array(1))[0] % 1000); };
-let myGuess = null, salt = null;
+let myGuess = null, salt = null, myDigest = null;
 const $ = id => document.getElementById(id);
 function render(guesses, payouts, target) {
   const names = ["You", "Seat 2", "Seat 3", "Seat 4"];
@@ -98,12 +98,17 @@ $("commit").onclick = async () => {
   salt = crypto.getRandomValues(new Uint8Array(32));
   const buf = new Uint8Array([...new TextEncoder().encode("vault-reveal-v1"), g & 255, g >> 8, ...salt]);
   const digest = await crypto.subtle.digest("SHA-256", buf);
+  myDigest = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
   $("hash").textContent = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
   $("status").textContent = "Committed. Only the hash is public — nobody can copy your guess.";
   $("commit").disabled = true; $("guess").disabled = true; $("reveal").disabled = false;
   render([null, null, null, null]);
 };
-$("reveal").onclick = () => {
+$("reveal").onclick = async () => {
+  const buf = new Uint8Array([...new TextEncoder().encode("vault-reveal-v1"), myGuess & 255, myGuess >> 8, ...salt]);
+  const digest = await crypto.subtle.digest("SHA-256", buf);
+  const hex = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
+  if (hex !== myDigest) { $("status").textContent = "Reveal does not match the commitment — rejected."; return; }
   $("status").textContent = "Revealed and verified against the commitment. Now the target can be drawn.";
   $("reveal").disabled = true; $("draw").disabled = false;
   render([myGuess, ...bots]);
@@ -117,7 +122,7 @@ $("draw").onclick = () => {
   render(guesses, payouts, target);
 };
 $("again").onclick = () => {
-  myGuess = null; salt = null;
+  myGuess = null; salt = null; myDigest = null;
   $("hash").textContent = "—"; $("result").textContent = "";
   $("status").textContent = "Three training seats are seated. Commit to start.";
   $("commit").disabled = false; $("guess").disabled = false;

@@ -25,7 +25,7 @@ remainder dealt in seat order. Fairness comes from ordering, not secrecy:
 commit-reveal stops copycat guesses while only hashes are public, and the
 VRF request is sent only after reveals close, so the target does not exist
 until guesses are immutable. A VRF timeout aborts the room with refunds —
-never a selective redraw. Chips are simulated; no real assets.
+never a selective redraw. Chips are simulated; no real assets. For the Play the Market theme, it turns a market-style read — where will the number land? — into a real-time, own-your-seat game loop: stake, lock a position by hash, reveal, and settle against a target nobody could front-run.
 
 Integration evidence (devnet, room 1797621784, 2026-12-19, slice items 1-8 all pass;
 item 7 abort-refund in room 1797621785):
@@ -42,7 +42,7 @@ commit-reveal 猜数金库。每席押 100 模拟筹码，提交一个 0–999 �
 最近者分奖池，并列平分、余数按席位序补。公平靠顺序不靠保密：
 下注期链上只有哈希抄不到数，VRF 请求在揭晓关闭后才发出，目标数在
 猜测不可变之前不存在。VRF 超时整局退款作废，绝不选择性重抽。
-筹码是模拟的，无真实资产。
+筹码是模拟的，无真实资产。契合 Play the Market 主题：把「数字会落在哪」的市场式判断做成实时、自有席位的游戏循环——下注、哈希锁仓、揭晓、与无人能抢跑的目标结算。
 
 集成证据（devnet，room 1797621784，2026-12-19，纵切 item1-8 全过；
 item7 作废退款在 room 1797621785）：
