@@ -17,6 +17,7 @@
   button:disabled{opacity:.45;cursor:not-allowed}
   input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0d1117;color:var(--fg);font-size:1.1rem}
   code{word-break:break-all;color:var(--mut)} .mut{color:var(--mut)} .big{font-size:1.6rem;font-weight:800}
+  :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   ol li{margin:.4em 0} a{color:#58a6ff}
 </style>
 </head>
@@ -32,7 +33,7 @@
   until guesses are immutable. A VRF timeout aborts with refunds, never a redraw.</p>
   <p class="mut">Program (devnet): <code>7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi</code><br>
   Chips are simulated. No real assets. This page is a playable offline mirror of the
-  on-chain rules; devnet slice items 1-6 passed (room 1797573216); evidence in the repo under evidence/.</p>
+  on-chain rules; devnet slice items 1-8 passed (room 1797621784); evidence in the repo under evidence/.</p>
 
   <section class="card" aria-label="Playable demo">
     <h2>Play a round (offline mirror)</h2>
@@ -83,7 +84,7 @@ function render(guesses, payouts, target) {
   const names = ["You", "Seat 2", "Seat 3", "Seat 4"];
   $("seats").innerHTML = names.map((n, i) =>
     `<div class="seat${payouts && payouts[i] > 0 ? " win" : ""}"><b>${n}</b><br>` +
-    `Guess: ${guesses[i] === null ? "🔒 committed" : guesses[i]}<br>` +
+    `Guess: ${guesses[i] === null ? "committed (hash locked)" : guesses[i]}<br>` +
     `Cash: ${1000 - 100 + (payouts ? payouts[i] : 0)} chips` +
     (payouts ? `<br>Payout: ${payouts[i]}` : "") + `</div>`).join("");
   if (target !== undefined) $("result").textContent = `Vault target: ${target}`;

@@ -4,7 +4,7 @@
 单测 14/14、前端离线镜面 `app/index.html` 与 demo 脚本 `demo/DEMO-SCRIPT.md` 已备；
 program `7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi` 已部署 devnet，
 room 1797621784 纵切 item1-8 全 pass（2026-12-19），证据 `evidence/slice-evidence-room1797621784-item8.json`；
-item7 作废退款在 room 1797621785 验证；75 秒离线证据回放 demo 片已备（字幕幻灯版，非实时录屏，画面已标注 devnet evidence replay）。
+item7 作废退款在 room 1797621785 验证；75 秒离线证据回放 demo 片已备（字幕幻灯版，非实时录屏，画面已标注 devnet evidence replay）：demo/vault-reveal-demo-offline.mp4；在线镜面 https://zhanghaozhi001.github.io/vault-reveal/app/ 。
 这是 PREP.md P1-6 分支 A 的预备件：若 Private ER 本身
 不可用（delegate / 权限 / 鉴权 / commit 故障），切到本案，不切同依赖 Private ER
 的 Vault Heist。奖池 $1,000.00 USD（1st $500.00 / 2nd $250.00 / 3rd $150.00 /

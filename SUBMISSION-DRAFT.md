@@ -1,4 +1,4 @@
-# Vault Reveal 提交材料草稿（部署+纵切 8/8 已过 2026-12-19，待 profile/视频后提交，GitHub 已推）
+# Vault Reveal 提交材料草稿（部署+纵切 8/8 已过 2026-12-19，待 profile/表单提交，demo 与 website 已托管于 GitHub/Pages）
 
 奖池 $1,000.00 USD，截止 2026-12-22 18:00 CST，内部死线 12-21 18:00 CST。
 Program ID: `7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi`（devnet 已部署 deployed=true，Explorer: https://explorer.solana.com/address/7MQR3rmgVAK1dgKEVtspfebQfR9VbDJNBEuuKTuRLrPi?cluster=devnet ）
@@ -52,8 +52,8 @@ evidence/slice-evidence-room1797621784-item8.json。
 
 ## 表单字段待填清单
 - 姓名/邮箱/居住国/角色：以 profile 实页为准（卡用户 Telegram 确认）
-- 收款钱包：Solana 默认收款地址（只收不签，提交时从记忆文件取，不在此复述）
+- 收款钱包：Solana 默认收款地址（只收不签，与操作钱包 HRuKZ…不同，确切值以 ../PROFILE-FINAL.md Payout wallet 行为准，填表时逐字回读）
 - 分类 ≤3：Game / VRF / Ephemeral Rollup（以表单选项为准）
-- GitHub：https://github.com/ZhangHaozhi001/vault-reveal （公开仓，2026-12-19 推仓回读核实，提交前再核远端 main=本地 HEAD）；网站：app/index.html 单文件离线镜面（未托管，表单若必填 URL 须先部署）；Pitch&Demo：75 秒离线证据回放片 ~/workspace/solana-blitz-v11/demo/vault-reveal-demo-offline.mp4 已备，须上传取链接后填
+- GitHub：https://github.com/ZhangHaozhi001/vault-reveal （公开仓，2026-12-20 08:56 CST ls-remote main=3dfd6a3=本地 HEAD，证据 ../evidence/remote-head-20261220.md；2026-12-21 推仓后以 ls-remote 新 head 为准，勿引用旧 master f337953）；网站：https://zhanghaozhi001.github.io/vault-reveal/app/ （GitHub Pages 托管 app/index.html）；Pitch&Demo：https://github.com/ZhangHaozhi001/vault-reveal/blob/main/demo/vault-reveal-demo-offline.mp4 （75 秒离线证据回放片，非实时录屏）
 - 链上地址：Program ID 如上；Explorer 链接已补（item1-8 证据齐）
-- X 账号：@0xMogul；队友 Telegram：按组队口径填
+- X 账号：@0xMogul；队友 Telegram：solo 留空（与 PROFILE-FINAL 一致；表单若必填则停下回报，不编造）

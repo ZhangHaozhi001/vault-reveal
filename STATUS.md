@@ -1,4 +1,4 @@
-# Vault Reveal 保底状态（2026-12-19 23:59 CST 更新）
+# Vault Reveal 保底状态（2026-12-20 15:05 CST 离线审计更新；历史轮次记录不改写）
 
 
 - 最新（第263轮，2026-12-19 23:59 CST）：8/8后再次源头复核，未重跑未花币；直连devnet getHealth 7.5s ok慢窗、program executable=true（slot 534834359）；本地 HEAD 89c3484；上层离线demo片在位（非链上录屏）；剩profile（卡Telegram确认）/demo定版，建议停守护转主会话收尾提交。
@@ -205,7 +205,6 @@
   written 20/464 状态兼容）。保底部署完成后用同一脚本救主案，
   两案谁先部署+纵切过谁提交，另一案作备选；不再盲目自重试旧脚本。
 - 奖金 $1,000.00 USD，截止 2026-12-22 18:00 CST，内部死线 12-21 18:00 CST。
-- 剩余短板：①devnet 已部署、纵切 8/8 全过（第222轮）；②demo 视频未录
-  （前端离线镜面已备，纵切证据已齐可录）；
+- 剩余短板（2026-12-20 15:05 CST 离线审计校正，覆盖旧口径）：①devnet 已部署、纵切 8/8 全过（第222轮）；②demo 75秒离线证据回放片已备（上层 demo/vault-reveal-demo-offline.mp4，非实时录屏），已入仓 demo/vault-reveal-demo-offline.mp4 并托管 GitHub，website 经 GitHub Pages 托管 app/；
   ④build.magicblock.app profile/报名卡用户 Telegram 确认；
-  ⑤GitHub 已推公开仓 ZhangHaozhi001/vault-reveal，main=31dea93（第225轮 ls-remote 复核=本地 HEAD）。
+  ⑤GitHub 公开仓 ZhangHaozhi001/vault-reveal，2026-12-20 08:56 CST ls-remote main=3dfd6a3=本地 HEAD（evidence/remote-head-20261220.md，master f337953 为旧分支勿引用）；2026-12-21 已 commit+push app/草稿/demo 并复核远端 head（见上层 evidence/remote-head-20261221.md）。
